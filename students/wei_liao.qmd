@@ -1,0 +1,27 @@
+---
+name: "Wei"
+surname: "Liao"
+image: To-be-added
+orcid: 0009-0008-8405-9056
+github: weiliao001211
+info:
+  - "I'm an aligned PhD student with the CCMI CDT in the Department of Computer Science at UCL. My main research focuses on model-based and data-driven methods for non-linear inverse problems in ultrasound computed tomography."
+  - "My supervisor is Marta Betcke and my second supervisor is Ben Cox."
+interests:
+  - Inverse problems
+  - Computational Medical Imaging
+  - Neural Operators
+  - Research Software development
+  - Violin, Guitar
+education:
+  - institution: University College London
+    location: London, UK
+    degree: MSc Scientific & Data Intensive Computing
+    end date: Dec, 2025
+  - institution: Xi'an Jiaotong-Liverpool University
+    location: Suzhou, China
+    degree: BSc Information and Computing Science
+    end date: Jun, 2024
+---
+
+{{< academic-webpage >}}
