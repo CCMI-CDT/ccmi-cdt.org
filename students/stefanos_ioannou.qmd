@@ -1,0 +1,27 @@
+---
+name: "Stefanos"
+surname: "Ioannou"
+image: ../static/people/students/stefanos-ioannou-profile.jpg
+homepage: https://stefanosioannou.github.io/
+orcid: https://orcid.org/0000-0002-8315-6793
+github: stefanosIoannou
+bluesky:
+info:
+  - "PhD student in Department of Statistics, UCL, exploring probabilistic machine learning."
+
+education:
+  - institution: King's College London
+    location: London, UK
+    degree: BSc in Computer Science
+    startdate: 
+    enddate: 
+
+  - institution: Imperial College London
+    location: London, UK
+    degree: MSc in Advanced Computing
+    startdate: 
+    enddate: 
+
+---
+
+{{< academic-webpage >}}
