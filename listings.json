@@ -12,45 +12,6 @@
     ]
   },
   {
-    "listing": "/student_list.html",
-    "items": [
-      "/students/ross_ah-weng.html",
-      "/students/ammar_ali.html",
-      "/students/saptarshi_bandyopadhyay.html",
-      "/students/samiat_baruwa.html",
-      "/students/anastasia_chanbour.html",
-      "/students/louis_clare.html",
-      "/students/sebastian_cordoba.html",
-      "/students/thomas_ghorbanian.html",
-      "/students/divij_ghose.html",
-      "/students/tamsin_giltinan.html",
-      "/students/kelan_gray.html",
-      "/students/anees_hussain.html",
-      "/students/stefanos_ioannou.html",
-      "/students/maciej_Kaczorek.html",
-      "/students/miguel_lara.html",
-      "/students/callum_lau.html",
-      "/students/kian_makela.html",
-      "/students/ollie_nash.html",
-      "/students/shany_neeman.html",
-      "/students/jens_nielsen.html",
-      "/students/lewis_odonnell.html",
-      "/students/lucas_pigott.html",
-      "/students/marta_piperno.html",
-      "/students/skye_purchase.html",
-      "/students/ash_robson.html",
-      "/students/charlotte_savage.html",
-      "/students/bryce_shirley.html",
-      "/students/jordan_simbananiye.html",
-      "/students/ben_stewart.html",
-      "/students/advaith_velavan.html"
-    ]
-  },
-  {
-    "listing": "/team.html",
-    "items": []
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/blog/posts/ccmi_the_history.html",
@@ -81,6 +42,46 @@
       "/events/posts/2026_seminar_20_10.html",
       "/events/posts/2026_seminar_02_10.html",
       "/events/posts/2025_first_training_week.html"
+    ]
+  },
+  {
+    "listing": "/team.html",
+    "items": []
+  },
+  {
+    "listing": "/student_list.html",
+    "items": [
+      "/students/ross_ah-weng.html",
+      "/students/ammar_ali.html",
+      "/students/saptarshi_bandyopadhyay.html",
+      "/students/samiat_baruwa.html",
+      "/students/anastasia_chanbour.html",
+      "/students/louis_clare.html",
+      "/students/sebastian_cordoba.html",
+      "/students/thomas_ghorbanian.html",
+      "/students/divij_ghose.html",
+      "/students/tamsin_giltinan.html",
+      "/students/kelan_gray.html",
+      "/students/anees_hussain.html",
+      "/students/stefanos_ioannou.html",
+      "/students/maciej_Kaczorek.html",
+      "/students/miguel_lara.html",
+      "/students/callum_lau.html",
+      "/students/kian_makela.html",
+      "/students/ollie_nash.html",
+      "/students/shany_neeman.html",
+      "/students/jens_nielsen.html",
+      "/students/lewis_odonnell.html",
+      "/students/lucas_pigott.html",
+      "/students/marta_piperno.html",
+      "/students/skye_purchase.html",
+      "/students/ash_robson.html",
+      "/students/charlotte_savage.html",
+      "/students/bryce_shirley.html",
+      "/students/jordan_simbananiye.html",
+      "/students/carl_somers.html",
+      "/students/ben_stewart.html",
+      "/students/advaith_velavan.html"
     ]
   },
   {
