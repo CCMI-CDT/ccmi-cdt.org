@@ -25,9 +25,6 @@ quarto preview
 
 Alternatively, you can install VS Code's Quarto plugin and use its preview function.
 
-If you are using an older version of quarto, you may need to remove the file CLAUDE.md locally 
-in order to get the website to build.
-
 ## License
 The content of the CCMI website and this repository is licensed under a
 [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license](LICENSE.txt).
