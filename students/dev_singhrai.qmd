@@ -1,7 +1,6 @@
 ---
 name: "Dev"
 surname: "Singhrai"
-
 github: DSRai2025
 
 info:
