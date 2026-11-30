@@ -147,249 +147,263 @@
     "text": "The four year research thesis will lead to a PhD degree from either UCL or Imperial College.\nAs part of the interview process students choose an available research project either at UCL or at Imperial College.\nThesis topics are across the interface of computational modelling, data sciences, and research software engineering. While most of our students have supervisors from mathematics, statics, or computer science, we also have some projects in other departments (e.g. chemistry, medicine), as long as they fall into the remit of the CDT."
   },
   {
-    "objectID": "students/kelan_gray.html",
-    "href": "students/kelan_gray.html",
-    "title": "Kelan Gray",
+    "objectID": "students/stefanos_ioannou.html",
+    "href": "students/stefanos_ioannou.html",
+    "title": "Stefanos Ioannou",
     "section": "",
-    "text": "Hello! My name is Kelan. I am a PhD student in the Department of Mathematics at Imperial College London, supervised by Nicolas Boullé and Matthew Colbrook. My main research focus is the development of data-driven methods for partial differential equations, particularly through the lens of Koopman operators."
+    "text": "PhD student in Department of Statistics, UCL, exploring probabilistic machine learning."
   },
   {
-    "objectID": "students/kelan_gray.html#interests",
-    "href": "students/kelan_gray.html#interests",
-    "title": "Kelan Gray",
+    "objectID": "students/stefanos_ioannou.html#education",
+    "href": "students/stefanos_ioannou.html#education",
+    "title": "Stefanos Ioannou",
+    "section": "Education",
+    "text": "Education\n      King’s College London | London, UKBSc in Computer Science | \n      Imperial College London | London, UKMSc in Advanced Computing |"
+  },
+  {
+    "objectID": "students/charlotte_savage.html",
+    "href": "students/charlotte_savage.html",
+    "title": "Charlotte Savage",
+    "section": "",
+    "text": "I am a recovering Law graduate/start up product owner/data scientist working on improving image quantification methods in brain-focused Positron Emission Tomography (PET), supervised by Prof. Kris Thielemans at UCL.\nOutside of academia, I love theatre, running, live music, and art (except pointillism)."
+  },
+  {
+    "objectID": "students/charlotte_savage.html#education",
+    "href": "students/charlotte_savage.html#education",
+    "title": "Charlotte Savage",
+    "section": "Education",
+    "text": "Education\n      King’s College LondonLLB (Hons) Law with European Legal Studies\n      University of the Witwatersrand | Johannesburg, South AfricaBSc (Hons) Computational & Applied Mathematics | \n      University College LondonMSc Scientific & Data Intensive Computing"
+  },
+  {
+    "objectID": "students/lewis_odonnell.html",
+    "href": "students/lewis_odonnell.html",
+    "title": "Lewis O’Donnell",
+    "section": "",
+    "text": "Lewis is a PhD student in the Sustainability and Machine Learning Group at UCL supervised by Marc Deisenroth. He is focused on building a purely data driven machine learning model with the experimental data from the JET Tokamak fusion reactor. This envolves research into generative modelling, time series analysis, GNNs, transformers and physics informed approaches. His research is part-funded by UKAEA, with industry supervison from Samuel Jackson.\nIn addition to his PhD, Lewis is a keen cricketer; he currently plays for the Scotland A side and is a recipient of the UCL Elite Athletes Scholarship."
+  },
+  {
+    "objectID": "students/lewis_odonnell.html#interests",
+    "href": "students/lewis_odonnell.html#interests",
+    "title": "Lewis O’Donnell",
     "section": "Interests",
-    "text": "Interests\n      \n        Climbing        Guitar"
+    "text": "Interests\n      \n        ML for Fusion        Scientific Machine Learning        Generative Modelling        Sports        Coffee"
   },
   {
-    "objectID": "students/kelan_gray.html#publications",
-    "href": "students/kelan_gray.html#publications",
-    "title": "Kelan Gray",
+    "objectID": "students/lewis_odonnell.html#publications",
+    "href": "students/lewis_odonnell.html#publications",
+    "title": "Lewis O’Donnell",
     "section": "Publications",
-    "text": "Publications\n      K. Gray, F. Brown, N. Boullé, M. J. Colbrook. Deep Embedded Multiplicative DMD for Algebra-Preserving Koopman Learning (2026), arXiv preprint, arXiv:2606.05131."
+    "text": "Publications\n      J. Burge, L. O’Donnell, B. Moseley. Discovering and modelling dynamics on latent manifolds with neural geodesic flows (2025), Differentiable Systems and Scientific Machine Learning NeurIPS Workshop."
   },
   {
-    "objectID": "students/kelan_gray.html#education",
-    "href": "students/kelan_gray.html#education",
-    "title": "Kelan Gray",
+    "objectID": "students/lewis_odonnell.html#education",
+    "href": "students/lewis_odonnell.html#education",
+    "title": "Lewis O’Donnell",
     "section": "Education",
-    "text": "Education\n      University of Amsterdam | Amsterdam, NetherlandsMsc Mathematics | Sept 2023 – Jul 2025\n      University of Manchester | Manchester, UKBsc in Mathematics with Computer Science | Sep 2020 – Jul 2023"
+    "text": "Education\n      Imperial College London | London, UKMSc Applied Mathematics (Scientific Computing and Machine Learning) | 2024 – 2025\n      Durham University | Durham, UKBSc Mathematics and Physics | 2020 – 2023"
   },
   {
-    "objectID": "students/divij_ghose.html",
-    "href": "students/divij_ghose.html",
-    "title": "Divij Ghose",
+    "objectID": "students/ollie_nash.html",
+    "href": "students/ollie_nash.html",
+    "title": "Oliver Nash",
     "section": "",
-    "text": "I am working with Prof. Colin Cotter on PDE-driven Digital Twins and Uncertainty Quantification using the Firedrake platform."
+    "text": "Oliver’s PhD focuses on inference & inverse problems for stochastic interacting particle systems. He is supervised by Professor Grigorios Pavliotis and Dr Nikolas Kantas. Previous research has focused on small noise limits of SDEs & PINNs.\nHe is an Imperial Sports Scholar for Fencing currently ranked 32 for Men’s foil in the UK."
   },
   {
-    "objectID": "students/divij_ghose.html#interests",
-    "href": "students/divij_ghose.html#interests",
-    "title": "Divij Ghose",
+    "objectID": "students/ollie_nash.html#interests",
+    "href": "students/ollie_nash.html#interests",
+    "title": "Oliver Nash",
     "section": "Interests",
-    "text": "Interests\n      \n        Scientific Computing        Uncertainty Quantification"
+    "text": "Interests\n      \n        Stochastic analysis        Applied PDE theory        Numerical analysis        Statistical inference"
   },
   {
-    "objectID": "students/divij_ghose.html#publications",
-    "href": "students/divij_ghose.html#publications",
-    "title": "Divij Ghose",
+    "objectID": "students/ollie_nash.html#publications",
+    "href": "students/ollie_nash.html#publications",
+    "title": "Oliver Nash",
     "section": "Publications",
-    "text": "Publications\n      T. Anandh, D. Ghose, H. Jain, S. Ganesan. FastVPINNs: Tensor-driven acceleration of VPINNs for complex geometries (2025), SIAM Journal on Scientific Computing (SISC) 47(3), C578–C600.\n      T. Anandh, D. Ghose, A. Tyagi, A. Gupta, S. Sarkar, S. Ganesan. An efficient hp-Variational PINNs framework for incompressible Navier-Stokes equations (2025), arXiv preprint arXiv:2409.04143.\n      T. Anandh, D. Ghose, S. Ganesan. FastVPINNs: An efficient tensor-based Python library for solving partial differential equations using hp-Variational Physics Informed Neural Networks (2024), Journal of Open Source Software 9(99).\n      D. Ghose, T. Anandh, H. Jain, P. Sunkad, S. Ganesan. Improving hp-variational physics-informed neural networks for steady-state convection-dominated problems (2025), Computer Methods in Applied Mechanics and Engineering (CMAME) 438."
+    "text": "Publications\n      Y. Zhu, Z. Li, D. Shi, L. Thompson, O. Nash, J. M. Lara Rangel, S. Li, B. Chen, R. Zhu, Q. Meng, H. Ni. SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs (2026), 10.48550/arXiv.2505.18511."
   },
   {
-    "objectID": "students/divij_ghose.html#education",
-    "href": "students/divij_ghose.html#education",
-    "title": "Divij Ghose",
+    "objectID": "students/ollie_nash.html#education",
+    "href": "students/ollie_nash.html#education",
+    "title": "Oliver Nash",
     "section": "Education",
-    "text": "Education\n      College of Engineering Pune | Pune, IndiaB.Tech (Hons.) in Mechanical Engineering | Sept 2015 – June 2019"
+    "text": "Education\n      PSL - Dauphine & ENS | Paris, FranceM2 in Theoretical and applied mathematics | Sept 2023 – Sept 2024\n      Durham University | Durham, UKMMath in mathematics | Sep 2019 – Jul 2023"
   },
   {
-    "objectID": "students/miguel_lara.html",
-    "href": "students/miguel_lara.html",
-    "title": "Miguel Lara-Rangel",
+    "objectID": "students/anastasia_chanbour.html",
+    "href": "students/anastasia_chanbour.html",
+    "title": "Anastasia Chanbour",
     "section": "",
-    "text": "I am a PhD student working on uncertainty-aware AI for informed decision-making, with a focus on applications in climate and finance. I have several years of experience implementing and leading applied AI projects across banking, financial risk, and pharma, including work on statistical model governance and model risk (regulation). In parallel, I like to contribute to initiatives that expand AI literacy, education, and policy capacity in emerging markets."
+    "text": "I am part of the Firedrake project. My research focusses on developping software abstractions for coupling Lagrangian particle models with finite-element PDE solvers, particularly in the context of nuclear fusion simulations. I am jointly supervised by the UK Atomic Energy Authority (UKAEA) and Prof. David Ham at Imperial College London.\nOutside my research, I am interested in foundational topics in computer science, including language design, compilers and software verification methods."
   },
   {
-    "objectID": "students/miguel_lara.html#interests",
-    "href": "students/miguel_lara.html#interests",
-    "title": "Miguel Lara-Rangel",
+    "objectID": "students/anastasia_chanbour.html#interests",
+    "href": "students/anastasia_chanbour.html#interests",
+    "title": "Anastasia Chanbour",
     "section": "Interests",
-    "text": "Interests\n      \n        Foundational AI and learning theory        Uncertainty quantification and probabilistic machine learning        Model risk management, AI regulation and accountability        AI for climate and environmental decision-making        Quantitative finance and risk management        Philosophy and history"
+    "text": "Interests\n      \n        Video games        Staying active (running and gym)"
   },
   {
-    "objectID": "students/miguel_lara.html#publications",
-    "href": "students/miguel_lara.html#publications",
-    "title": "Miguel Lara-Rangel",
+    "objectID": "students/anastasia_chanbour.html#education",
+    "href": "students/anastasia_chanbour.html#education",
+    "title": "Anastasia Chanbour",
+    "section": "Education",
+    "text": "Education\n      Imperial College London | London, UKMSc Advanced Computing | Sept 2024 – Sept 2025\n      London School of Economics and Political Science | London, UKBSc Mathematics with Economics | Sept 2019 – Sept 2022"
+  },
+  {
+    "objectID": "students/advaith_velavan.html",
+    "href": "students/advaith_velavan.html",
+    "title": "Advaith Velavan",
+    "section": "",
+    "text": "I am working on building novel numerical methods to solve mean-field games in a high-dimensional setting with Dr. Dante Kalise."
+  },
+  {
+    "objectID": "students/advaith_velavan.html#interests",
+    "href": "students/advaith_velavan.html#interests",
+    "title": "Advaith Velavan",
+    "section": "Interests",
+    "text": "Interests\n      \n        Numerical analysis        ML for Differential Equations        Tennis"
+  },
+  {
+    "objectID": "students/advaith_velavan.html#education",
+    "href": "students/advaith_velavan.html#education",
+    "title": "Advaith Velavan",
+    "section": "Education",
+    "text": "Education\n      Imperial College London | London, UKMSci Mathematics | Oct 2020 – Jun 2025"
+  },
+  {
+    "objectID": "students/maciej_Kaczorek.html",
+    "href": "students/maciej_Kaczorek.html",
+    "title": "Maciej Kaczorek",
+    "section": "",
+    "text": "Maciej Kaczorek is a current CCMI CDT PhD student. He graduated from University College London with an MSc degree in Machine Learning. Currently, Maciej is working with Martin Benning and Nicholas Lesica on Improving impaired hearing through sound reconstruction from neural activity patterns.\nOutside academia he’s interested in electronic music and speciality coffee."
+  },
+  {
+    "objectID": "students/maciej_Kaczorek.html#interests",
+    "href": "students/maciej_Kaczorek.html#interests",
+    "title": "Maciej Kaczorek",
+    "section": "Interests",
+    "text": "Interests\n      \n        Machine Learning        Neuroscience        Inverse Problems        Audio Processing"
+  },
+  {
+    "objectID": "students/maciej_Kaczorek.html#publications",
+    "href": "students/maciej_Kaczorek.html#publications",
+    "title": "Maciej Kaczorek",
     "section": "Publications",
-    "text": "Publications\n      J. M. Lara-Rangel, et al.. Exploring Pseudo-Token Approaches in Transformer Neural Processes (2025), AABI 2025.\n      J. M. Lara-Rangel, et al.. Learning to Forget with Hypernetworks (2024), AdvML-Frontiers @ NeurIPS 2024.\n      J. M. Lara-Rangel, et al.. On the Limits of Applying Graph Transformers for Brain Connectome Classification (2025), ICBINB @ ICLR 2025."
+    "text": "Publications\n      P. Arina, D. Ferrari, M. R. Kaczorek, N. Tetlow, A. Dewar, R. Stephens, D. Martin, R. Moonesinghe, M. Singer, J. Whittle, E. B. Mazomenos. Assessing perioperative risks in a mixed elderly surgical population using machine learning: A multi-objective symbolic regression approach to cardiorespiratory fitness derived from cardiopulmonary exercise testing (2025), PLOS Digital Health 4(5), 10.1371/journal.pdig.0000851.\n      P. Arina, J. Whittle, M. R. Kaczorek, D. Ferrari, N. Tetlow, A. Dewar, R. Stephens, D. Martin, S. R. Moonesinghe, E. B. Mazomenos, M. Singer. Metabolic Flexibility as a Candidate Mechanism for the Development of Postoperative Morbidity (2025), Anesthesia & Analgesia 141(5), 1078–1088, 10.1213/ANE.0000000000007494.\n      P. Arina, M. R. Kaczorek, D. A. Hofmaenner, W. Pisciotta, P. Refinetti, M. Singer, E. B. Mazomenos, J. Whittle. Prediction of Complications and Prognostication in Perioperative Medicine: A Systematic Review and PROBAST Assessment of Machine Learning Tools (2024), Anesthesiology 140(1), 85–101, 10.1097/ALN.0000000000004764."
   },
   {
-    "objectID": "students/miguel_lara.html#education",
-    "href": "students/miguel_lara.html#education",
-    "title": "Miguel Lara-Rangel",
+    "objectID": "students/maciej_Kaczorek.html#education",
+    "href": "students/maciej_Kaczorek.html#education",
+    "title": "Maciej Kaczorek",
     "section": "Education",
-    "text": "Education\n      University of Cambridge | Cambridge, UKMPhil in Machine Learning and Machine Intelligence | 2023 – 2024\n      Benemérita Universidad Autónoma de Puebla | Puebla, MexicoBSc in Actuarial Science | 2016 – 2020"
+    "text": "Education\n      University College London | London, UKBEng Electronic and Electrical Engineering | Sept 2019 – July 2022\n      University College London | London, UKMSc Data Science and Machine Learning | Sept 2023 – Sept 2024"
   },
   {
-    "objectID": "students/skye_purchase.html",
-    "href": "students/skye_purchase.html",
-    "title": "Skye Purchase",
+    "objectID": "students/ben_stewart.html",
+    "href": "students/ben_stewart.html",
+    "title": "Ben Stewart",
     "section": "",
-    "text": "I am interested in AI safety focusing on alignment and interpretability. I am currently focusing on aligning diffusion models to physics simulations and general spatio-temporal data.\nOutside of academia I am a member of the Imperial Ceilidh band and run my own folk dancing session Oval English Country Dance. I love climbing, gardening, crocheting and am an avid believer in visible mending."
+    "text": "Ben is a PhD student in the Computational Optimisation Group at Imperial College London, focusing on probabilistic machine learning for dynamic systems (initially Neural ODEs) with downstream applications to chemical experiment design - including small molecule synthesis and small-scale biomanufacturing - in collaboration with Merck & Co. He is passionate about accelerating scientific discovery through data-driven and physics-driven computational models. He holds an MSc in Chemistry from the University of York, which included a year of research in the University of Sydney’s quantum computing lab."
   },
   {
-    "objectID": "students/skye_purchase.html#interests",
-    "href": "students/skye_purchase.html#interests",
-    "title": "Skye Purchase",
+    "objectID": "students/ben_stewart.html#interests",
+    "href": "students/ben_stewart.html#interests",
+    "title": "Ben Stewart",
     "section": "Interests",
-    "text": "Interests\n      \n        Folk dance and music        Climbing        Crochet and cross stitch        Open source development        Gardening"
+    "text": "Interests\n      \n        AI for science        Simulating nature        Quantum Computing        Economics & investing        Venture capital        Various sports"
   },
   {
-    "objectID": "students/skye_purchase.html#publications",
-    "href": "students/skye_purchase.html#publications",
-    "title": "Skye Purchase",
+    "objectID": "students/ben_stewart.html#publications",
+    "href": "students/ben_stewart.html#publications",
+    "title": "Ben Stewart",
     "section": "Publications",
-    "text": "Publications\n      S. Purchase, Y. Zhao, R. D. Mullins. Revisiting Embeddings for Graph Neural Networks (2022), Learning on Graphs Conference, 10.48550/arXiv.2209.09338."
+    "text": "Publications\n      V. C. Olaya-Agudelo*, B. Stewart*, et al. Simulating open-system molecular dynamics on analog quantum computers (2025), Physical Review Research 7(2), 23215, 10.1103/PhysRevResearch.7.023215, (*equal contribution).\n      P. B. Karadakov, B. Stewart, D. L. Cooper. Magnetic Shielding Analysis of Bonding in [1.1.1]Propellane (2023), The Journal of Physical Chemistry A 127(4), 861–869, 10.1021/acs.jpca.2c06450."
   },
   {
-    "objectID": "students/skye_purchase.html#education",
-    "href": "students/skye_purchase.html#education",
-    "title": "Skye Purchase",
+    "objectID": "students/ben_stewart.html#education",
+    "href": "students/ben_stewart.html#education",
+    "title": "Ben Stewart",
     "section": "Education",
-    "text": "Education\n      University of Cambridge | Cambridge, UKBA in Computer Science | Sept 2020 – June 2023\n      University College London | London, UKMSc in Machine Learning | Sept 2024 – Sept 2025"
+    "text": "Education\n      University of Sydney | Sydney, NSW, AustraliaMSc Research Placement | 2022 – 2023\n      University of York | York, UKMSc (Integrated) in Chemistry | 2019 – 2023"
   },
   {
-    "objectID": "students/lucas_pigott.html",
-    "href": "students/lucas_pigott.html",
-    "title": "Lucas Pigott",
+    "objectID": "students/louis_clare.html",
+    "href": "students/louis_clare.html",
+    "title": "Louis Clare",
     "section": "",
-    "text": "Within my project, I am developing robust multi-fidelity, multi-objective Bayesian inference methods for the optimisation of image-based sensor placement in fusion validation experiments. These optimisations will use a multi-physics simulation as input and output an array of image-based diagnostics and their positions along with predicted measurement uncertainties.\nOutside of my studies, I am a member of the Imperial College Symphony Orchestra and the university poker society."
+    "text": "Louis’ research interests are in active matter, mechanobiology and mathematical biology as a whole.\nHe is passionate about combining theory and computation to create usable software which sheds light on the mathematics behind biological processes"
   },
   {
-    "objectID": "students/lucas_pigott.html#interests",
-    "href": "students/lucas_pigott.html#interests",
-    "title": "Lucas Pigott",
+    "objectID": "students/louis_clare.html#interests",
+    "href": "students/louis_clare.html#interests",
+    "title": "Louis Clare",
     "section": "Interests",
-    "text": "Interests\n      \n        Violin        Football        Volleyball        Reading"
+    "text": "Interests\n      \n        Mathematical Biology        Active Matter        Outreach"
   },
   {
-    "objectID": "students/lucas_pigott.html#education",
-    "href": "students/lucas_pigott.html#education",
-    "title": "Lucas Pigott",
-    "section": "Education",
-    "text": "Education\n      University of Bath | Bath, UKBSc in Natural Sciences with Study Year Abroad | Sept 2021 – June 2025\n      University of North Carolina at Greensboro | North Carolina, USAStudy Year Abroad in Mathematics and Computer Science | Sept 2023 – June 2024"
-  },
-  {
-    "objectID": "students/ammar_ali.html",
-    "href": "students/ammar_ali.html",
-    "title": "Ammar Ali",
-    "section": "",
-    "text": "Ammar Ali is a PhD student at Imperial College London working in the OptiML PSE group. He is currently working on using multi-agent LLMs for chemical lab management assistance in collaboration with BASF."
-  },
-  {
-    "objectID": "students/ammar_ali.html#education",
-    "href": "students/ammar_ali.html#education",
-    "title": "Ammar Ali",
-    "section": "Education",
-    "text": "Education\n      University of Manchester | Manchester, UKMEng in Chemical Engineering | Sept 2021 – June 2025"
-  },
-  {
-    "objectID": "students/anees_hussain.html",
-    "href": "students/anees_hussain.html",
-    "title": "Anees Hussain",
-    "section": "",
-    "text": "UCL Mathematics PhD student under Prof. Timo Betcke and Prof. Martin Benning.\nCurrently working with Neural Operators."
-  },
-  {
-    "objectID": "students/anees_hussain.html#interests",
-    "href": "students/anees_hussain.html#interests",
-    "title": "Anees Hussain",
-    "section": "Interests",
-    "text": "Interests\n      \n        Quantitative Finance"
-  },
-  {
-    "objectID": "students/anees_hussain.html#education",
-    "href": "students/anees_hussain.html#education",
-    "title": "Anees Hussain",
-    "section": "Education",
-    "text": "Education\n      University College London | London, UKMSc Computational Finance | Sept 2023 – Aug 2024\n      Queen Mary University of London | London, UKBSc Mathematics and Statistics | Sept 2018 – Aug 2021"
-  },
-  {
-    "objectID": "students/shany_neeman.html",
-    "href": "students/shany_neeman.html",
-    "title": "Shany Neeman",
-    "section": "",
-    "text": "Shany is a data scientist with extensive industry experience who has chosen to expand her expertise through computational research. Her PhD research focuses on developing neural operators for solving high-frequency problems in acoustics."
-  },
-  {
-    "objectID": "students/shany_neeman.html#interests",
-    "href": "students/shany_neeman.html#interests",
-    "title": "Shany Neeman",
-    "section": "Interests",
-    "text": "Interests\n      \n        Numerical Analysis        PINNS        Fast Solvers        Low Rank Approximations"
-  },
-  {
-    "objectID": "students/shany_neeman.html#publications",
-    "href": "students/shany_neeman.html#publications",
-    "title": "Shany Neeman",
+    "objectID": "students/louis_clare.html#publications",
+    "href": "students/louis_clare.html#publications",
+    "title": "Louis Clare",
     "section": "Publications",
-    "text": "Publications\n      Shany Neeman, Haim Avron, Petros Drineas. Low-rank updates of matrix square roots (2022), Numerical Linear Algebra With Application 31."
+    "text": "Publications\n      R. Mok, F. Akhtar, L. Clare, C. Li, J. Ida, L. Ross, M. Campanelli. Using large language models for grading in education: an applied test for physics (2025), Physics Education 60(3), 10.1088/1361-6552/adb92b."
   },
   {
-    "objectID": "students/shany_neeman.html#education",
-    "href": "students/shany_neeman.html#education",
-    "title": "Shany Neeman",
+    "objectID": "students/louis_clare.html#education",
+    "href": "students/louis_clare.html#education",
+    "title": "Louis Clare",
     "section": "Education",
-    "text": "Education\n      Technion | Haifa, IsraelBSc in Computer Science | Sept 2009 – June 2013\n      Tel Aviv University | Tel Aviv, IsraelMSc in Applied Mathematics | Sept 2016 – May 2022"
+    "text": "Education\n      University College London | London, UKBSc in Theoretical Physics | Sept 2021 – June 2024\n      Imperial College London | London, UKMSc in Applied Mathematics | Oct 2024 – September 2025"
   },
   {
-    "objectID": "students/ross_ah-weng.html",
-    "href": "students/ross_ah-weng.html",
-    "title": "Ross Ah-Weng",
+    "objectID": "students/jordan_simbananiye.html",
+    "href": "students/jordan_simbananiye.html",
+    "title": "Jordan Simbananiye",
     "section": "",
-    "text": "I’m interested in floating-point pathologies in the statistics of simulated chaotic dynamical systems, supervised by Peter Coveney.\nGenerally reading around computational methods in dynamical systems, ergodic theory and statistical mechanics."
+    "text": "I’ve worked as a software engineer for almost a decade, building distributed systems, Machine Learning Infrastructure, data pipelines, and research tooling. I’m currently a PhD student, working with Matthew Graham and Samuel Livingstone on geometry-aware Monte Carlo methods for statistical inference. I’m a father of two, so outside of research I’m often rolling around and playing with my kids"
   },
   {
-    "objectID": "students/ross_ah-weng.html#interests",
-    "href": "students/ross_ah-weng.html#interests",
-    "title": "Ross Ah-Weng",
+    "objectID": "students/jordan_simbananiye.html#research_interests",
+    "href": "students/jordan_simbananiye.html#research_interests",
+    "title": "Jordan Simbananiye",
+    "section": "Research Interests",
+    "text": "Research Interests\n      \n        Monte Carlo methods        Stochastic Approximation        Geometric Inference        Dynamical Systems"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html#personal_interests",
+    "href": "students/jordan_simbananiye.html#personal_interests",
+    "title": "Jordan Simbananiye",
+    "section": "Personal Interests",
+    "text": "Personal Interests\n      \n        Manga + Anime        Football        Basketball"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html#education",
+    "href": "students/jordan_simbananiye.html#education",
+    "title": "Jordan Simbananiye",
+    "section": "Education",
+    "text": "Education\n      University of Southampton | Southampton, UKMPhys Physics | Sept 2013 – July 2017"
+  },
+  {
+    "objectID": "students/bryce_shirley.html",
+    "href": "students/bryce_shirley.html",
+    "title": "Bryce Shirley",
+    "section": "",
+    "text": "Bryce Shirley’s an aligned PhD student with the CCMI CDT, working as a Research Software Engineer in the Computational Maths Theme at STFC, UKRI.\nBryce’s PhD supervisor is Marta Betcke, and ARC supervisor is Mosè Giordano."
+  },
+  {
+    "objectID": "students/bryce_shirley.html#interests",
+    "href": "students/bryce_shirley.html#interests",
+    "title": "Bryce Shirley",
     "section": "Interests",
-    "text": "Interests\n      \n        Playing jazz/classical music        Climbing        Cooking + food in general"
+    "text": "Interests\n      \n        Inverse Problems        Computational Imaging        HPC        Salsa Dancing        Trail Running        Hiking"
   },
   {
-    "objectID": "students/ross_ah-weng.html#education",
-    "href": "students/ross_ah-weng.html#education",
-    "title": "Ross Ah-Weng",
+    "objectID": "students/bryce_shirley.html#education",
+    "href": "students/bryce_shirley.html#education",
+    "title": "Bryce Shirley",
     "section": "Education",
-    "text": "Education\n      Imperial College London | London, UKMSci in Mathematics | Sept 2021 – June 2025"
-  },
-  {
-    "objectID": "students/callum_lau.html",
-    "href": "students/callum_lau.html",
-    "title": "Callum Lau",
-    "section": "",
-    "text": "PhD student in Department of Mathematics, UCL. Currently exploring applications of Rough Path theory in generative modelling."
-  },
-  {
-    "objectID": "students/callum_lau.html#education",
-    "href": "students/callum_lau.html#education",
-    "title": "Callum Lau",
-    "section": "Education",
-    "text": "Education\n      University College London | London, UKMSc Computational Statistics and Machine Learning | Sept 2019 – Sept 2020\n      Durham University | Durham, UKBSc Mathematics | June 2016 – Sept 2019"
-  },
-  {
-    "objectID": "student_list.html",
-    "href": "student_list.html",
-    "title": "Current CCMI Students",
-    "section": "",
-    "text": "Ross Ah-Weng\n\n    Ammar Ali\n\n    Anastasia Chanbour\n\n    Louis Clare\n\n    Divij Ghose\n\n    Kelan Gray\n\n    Anees Hussain\n\n    Maciej Kaczorek\n\n    Miguel Lara-Rangel\n\n    Callum Lau\n\n    Oliver Nash\n\n    Shany Neeman\n\n    Lewis O'Donnell\n\n    Lucas Pigott\n\n    Skye Purchase\n\n    Charlotte Savage\n\n    Bryce Shirley\n\n    Jordan Simbananiye\n\n    Ben Stewart\n\n    Advaith Velavan\n\n\nNo matching items"
-  },
-  {
-    "objectID": "faq.html",
-    "href": "faq.html",
-    "title": "Frequently Asked Questions",
-    "section": "",
-    "text": "NoteWhat is CCMI?\n\n\n\n\n\nCCMI stands for Collaborative Computational Modelling at the Interface. Our vision is to train a future generation of scientists working at the interface of physics driven modelling, data driven modelling and research software engineering. Our trainees will move fluently across these interfaces, understanding their interdependencies to build the next generation of simulations and translate them to impacts in industry and society.\n\n\n\n\n\n\n\n\n\nNoteWhat is a CDT?\n\n\n\n\n\nCDT stands for ‘Centre for Doctoral Training’, where Universities, and their partners, come together to offer combined research and expertise to support and train PhD students. By undertaking your PhD in a CDT, you’ll be part of a prestigious cohort that will study together within a structured programme, providing a supportive and collaborative environment. You’ll join a thriving group and carry out your research alongside people from different backgrounds, with different perspectives.\n\n\n\n\n\n\n\n\n\nNoteHow will a PhD from the CCMI CDT benefit my career?\n\n\n\n\n\nYou will receive cutting edge training on the interface of data sciences, simulation, and research software engineering, opening up careers across research and engineering, the financial sector, tech companies, and anywhere that data and simulations are relevant. Your software skills will make you a highly sought after candidate for any development role and provide an advantage over many other data or simulation oriented PhD level training programmes.\n\n\n\n\n\n\n\n\n\nNoteHow long is the programme?\n\n\n\n\n\nThe programme is available as a 4 year, full time programme.\nThere is an option to study part time. This is available to postgraduate researchers that do not need a student visa to study in the UK. On the application form, there is a question to note whether you are applying for full time or part time study. Part time schedules will be built on a case-by-case basis and would be discussed at the interview stage, if you are shortlisted at the initial application stage\n\n\n\n\n\n\n\n\n\nNoteHow many students will there be in each cohort?\n\n\n\n\n\nThere will be approximately 14 students per cohort, starting in September each year of admission. These studentships will be evenly distributed across UCL and Imperial.\nThere will be a total of approximately 70-80 students, over a 5 year period.\n\n\n\n\n\n\n\n\n\nNoteWhen will the PhD Programme start?\n\n\n\n\n\nThe next cohort in the CCMI CDT will start in September 2027\n\n\n\n\n\n\n\n\n\nNoteAre these PhD opportunities funded? What is the stipend payment?\n\n\n\n\n\nYes, postgraduate researchers at the CCMI CDT will receive a full 4 year studentship (pro-rata for part-time students)\nTo cover living expenses, the UKRI rate (London-weighted) doctoral stipend, plus an additional £2,000 top-up, will be paid to postgraduate researchers each year, in regular instalments. The UKRI stipends tend to increase each year with inflation. The stipend for 2027/2028 will be confirmed in Spring 2027, but is estimated to be £24,522, giving a total estimated stipend of £26,522 including top-up. For more information on UKRI stipends, please visit their website.\nAnnual tuition will be paid and there is funding available to support research training costs such as conference attendance.\nFor additional information on the cost of studying in London, please visit the UCL website.\n\n\n\n\n\n\n\n\n\nNoteDo I need to contact a supervisor before applying?\n\n\n\n\n\nNo, you don’t need to contact a supervisor before applying. Unlike more traditional approaches to applying for a PhD, if you are interested in applying for the CCMI CDT, you are not required or expected to contact anyone about project supervision.\nIf you pass the interview stage, we will hold an open day for you to learn more about the project areas on offer. You will then have a chance to meet with supervisors to discuss projects.\n\n\n\n\n\n\n\n\n\nNoteHow is the programme structured?\n\n\n\n\n\nThe CCMI CDT programme rests on 3 foundations - a 4 year research thesis, collaborative interface working groups and a software journey. For more information about the structure of the programme, please visit our Training Programme pages\n\n\n\n\n\n\n\n\n\nNoteWill I get any industrial experience?\n\n\n\n\n\nNot all projects will automatically include industry experience. Some projects, co-sponsored by external industry partners, will have an expected placement at the partner institution as an integral part of the research. Some projects may also require students to work elsewhere as part of their research. This will be determined individually, as per the corresponding research projects and will form a component of the thesis.\nWhilst internships are not a mandatory component of the CDT, we do encourage and support students who are interested in industry experience. We welcome this discussion as part of your project matching, should you pass the interview stage of the application.\n\n\n\n\n\n\n\n\n\nNoteWhat are the entry requirements to apply?\n\n\n\n\n\nA UK Master’s degree in a relevant discipline with Merit, or a minimum of an upper second-class UK Bachelor’s degree in a relevant discipline, or an overseas qualification of an equivalent standard. Work experience may also be taken into account.\nRelevant disciplines are broadly STEM subjects (Science, Technology, Engineering, Mathematics). Related disciplines at the interface of STEM may be acceptable. During the application stage, we will assess the suitability of your technical background.\nThe English language level for this programme is: Level 1.\n\n\n\n\n\n\n\n\n\nNoteI already have a PhD qualification, can I still apply?\n\n\n\n\n\nYes, you can apply for the CCMI CDT if you already have obtained a PhD.\n\n\n\n\n\n\n\n\n\nNoteWhat funding rules do I need to be aware of?\n\n\n\n\n\nThere are residence requirements for postgraduate research funding from Engineering and Physical Sciences Research Council (EPSRC). UKRI-funded studentships are open to UK (home) and international students. To be considered a ‘home’ student, you must meet one of the following criteria set out by UKRI:\n\nbe a UK national\nhave settled status\nhave pre-settled status\nhave indefinite leave to remain or enter.\n\nAdditionally, you will need to meet specified residency requirements. The decision about fee status will be taken by the host university before a formal offer is made. If a candidate does not meet any of the above criteria, they will be classified as an international student. International applicants are eligible for tuition fees at the UK rate and a stipend at the UKRI rate. Some scholarships to cover the difference to full overseas tuition rates may be available and are given out on a competitive basis. However, there are restrictions on the number of overseas applicants funded through the CDT.\nWe encourage applications from international candidates, but please be aware that there is typically strong competition within universities for this limited funding.\nNormally, to be eligible for a full award from the EPSRC, a student must a) have no restrictions on how long they can stay in the UK and b) have been ordinarily resident in the UK for at least 3 years prior to the start of the studentship. For more details visit the UKRI website.\n\n\n\n\n\n\n\n\n\nNoteHow do I apply?\n\n\n\n\n\nThe application procedure consists of 4 stages: The Online Application, Interview, Project Matching, and pro-forma application for document and fee status check. To start the application please see the information provided here.\n\n\n\n\n\n\n\n\n\nNoteDo I need to submit a research proposal or choose supervisor when I apply?\n\n\n\n\n\nYou do not need to submit a proposal when you apply. We recruit for fit to CDT in the first instance. If you pass the interview stage of the application process, you will have the opportunity to learn more about our projects and supervisors and will meet potential supervisors one on one during our supervisor matching process.\n\n\n\n\n\n\n\n\n\nNoteI haven’t yet graduated from my current university course, can I still apply?\n\n\n\n\n\nYes. At the initial application stage we will ask you about qualifications you have already achieved, your current studies and predicted grades. If successful at interview and project matching, you would be made an offer which is conditional upon the outcome of your current studies.\n\n\n\n\n\n\n\n\n\nNoteDo I need to upload references when I apply?\n\n\n\n\n\nWe do not ask for references at the initial application stage. If you reach the offer stage, you will then be asked to supply references. References will be submitted after project matching, directly to UCL or Imperial, with your pro-forma application.\n\n\n\n\n\n\n\n\n\nNoteWhen will the interviews take place?\n\n\n\n\n\nFor all relevant application deadlines please see the information under How to apply.\n\n\n\n\n\n\n\n\n\nNoteWhen will I know if my application has been successful?\n\n\n\n\n\nShould you be invited to interview, we would aim to inform you of the outcome of the interview within a week."
+    "text": "Education\n      University of Nottingham | Nottingham, UKMMath Mathematics | Sept 2018 – June 2022"
   },
   {
     "objectID": "interview.html",
@@ -448,249 +462,249 @@
     "text": "A word of encouragement\nAll of us have gone through important interviews and all of us have been nervous and we are still getting nervous ourselves when interviewed for e.g. important grant applications or promotions. All of this is normal and does not work against you. So if you feel overwhelmed in the interview just stop for a moment and take a breather. We all understand this and it is perfectly fine. Should you feel too nervous in the interview we will try to give you break and continue later in the day if possible. Create an environment that helps you relax and always remember, the interview is there to get to know you. You have already managed the hurdle of shortlisting. You have a lot to offer and you can be proud of it."
   },
   {
-    "objectID": "students/bryce_shirley.html",
-    "href": "students/bryce_shirley.html",
-    "title": "Bryce Shirley",
+    "objectID": "faq.html",
+    "href": "faq.html",
+    "title": "Frequently Asked Questions",
     "section": "",
-    "text": "Bryce Shirley’s an aligned PhD student with the CCMI CDT, working as a Research Software Engineer in the Computational Maths Theme at STFC, UKRI.\nBryce’s PhD supervisor is Marta Betcke, and ARC supervisor is Mosè Giordano."
+    "text": "NoteWhat is CCMI?\n\n\n\n\n\nCCMI stands for Collaborative Computational Modelling at the Interface. Our vision is to train a future generation of scientists working at the interface of physics driven modelling, data driven modelling and research software engineering. Our trainees will move fluently across these interfaces, understanding their interdependencies to build the next generation of simulations and translate them to impacts in industry and society.\n\n\n\n\n\n\n\n\n\nNoteWhat is a CDT?\n\n\n\n\n\nCDT stands for ‘Centre for Doctoral Training’, where Universities, and their partners, come together to offer combined research and expertise to support and train PhD students. By undertaking your PhD in a CDT, you’ll be part of a prestigious cohort that will study together within a structured programme, providing a supportive and collaborative environment. You’ll join a thriving group and carry out your research alongside people from different backgrounds, with different perspectives.\n\n\n\n\n\n\n\n\n\nNoteHow will a PhD from the CCMI CDT benefit my career?\n\n\n\n\n\nYou will receive cutting edge training on the interface of data sciences, simulation, and research software engineering, opening up careers across research and engineering, the financial sector, tech companies, and anywhere that data and simulations are relevant. Your software skills will make you a highly sought after candidate for any development role and provide an advantage over many other data or simulation oriented PhD level training programmes.\n\n\n\n\n\n\n\n\n\nNoteHow long is the programme?\n\n\n\n\n\nThe programme is available as a 4 year, full time programme.\nThere is an option to study part time. This is available to postgraduate researchers that do not need a student visa to study in the UK. On the application form, there is a question to note whether you are applying for full time or part time study. Part time schedules will be built on a case-by-case basis and would be discussed at the interview stage, if you are shortlisted at the initial application stage\n\n\n\n\n\n\n\n\n\nNoteHow many students will there be in each cohort?\n\n\n\n\n\nThere will be approximately 14 students per cohort, starting in September each year of admission. These studentships will be evenly distributed across UCL and Imperial.\nThere will be a total of approximately 70-80 students, over a 5 year period.\n\n\n\n\n\n\n\n\n\nNoteWhen will the PhD Programme start?\n\n\n\n\n\nThe next cohort in the CCMI CDT will start in September 2027\n\n\n\n\n\n\n\n\n\nNoteAre these PhD opportunities funded? What is the stipend payment?\n\n\n\n\n\nYes, postgraduate researchers at the CCMI CDT will receive a full 4 year studentship (pro-rata for part-time students)\nTo cover living expenses, the UKRI rate (London-weighted) doctoral stipend, plus an additional £2,000 top-up, will be paid to postgraduate researchers each year, in regular instalments. The UKRI stipends tend to increase each year with inflation. The stipend for 2027/2028 will be confirmed in Spring 2027, but is estimated to be £24,522, giving a total estimated stipend of £26,522 including top-up. For more information on UKRI stipends, please visit their website.\nAnnual tuition will be paid and there is funding available to support research training costs such as conference attendance.\nFor additional information on the cost of studying in London, please visit the UCL website.\n\n\n\n\n\n\n\n\n\nNoteDo I need to contact a supervisor before applying?\n\n\n\n\n\nNo, you don’t need to contact a supervisor before applying. Unlike more traditional approaches to applying for a PhD, if you are interested in applying for the CCMI CDT, you are not required or expected to contact anyone about project supervision.\nIf you pass the interview stage, we will hold an open day for you to learn more about the project areas on offer. You will then have a chance to meet with supervisors to discuss projects.\n\n\n\n\n\n\n\n\n\nNoteHow is the programme structured?\n\n\n\n\n\nThe CCMI CDT programme rests on 3 foundations - a 4 year research thesis, collaborative interface working groups and a software journey. For more information about the structure of the programme, please visit our Training Programme pages\n\n\n\n\n\n\n\n\n\nNoteWill I get any industrial experience?\n\n\n\n\n\nNot all projects will automatically include industry experience. Some projects, co-sponsored by external industry partners, will have an expected placement at the partner institution as an integral part of the research. Some projects may also require students to work elsewhere as part of their research. This will be determined individually, as per the corresponding research projects and will form a component of the thesis.\nWhilst internships are not a mandatory component of the CDT, we do encourage and support students who are interested in industry experience. We welcome this discussion as part of your project matching, should you pass the interview stage of the application.\n\n\n\n\n\n\n\n\n\nNoteWhat are the entry requirements to apply?\n\n\n\n\n\nA UK Master’s degree in a relevant discipline with Merit, or a minimum of an upper second-class UK Bachelor’s degree in a relevant discipline, or an overseas qualification of an equivalent standard. Work experience may also be taken into account.\nRelevant disciplines are broadly STEM subjects (Science, Technology, Engineering, Mathematics). Related disciplines at the interface of STEM may be acceptable. During the application stage, we will assess the suitability of your technical background.\nThe English language level for this programme is: Level 1.\n\n\n\n\n\n\n\n\n\nNoteI already have a PhD qualification, can I still apply?\n\n\n\n\n\nYes, you can apply for the CCMI CDT if you already have obtained a PhD.\n\n\n\n\n\n\n\n\n\nNoteWhat funding rules do I need to be aware of?\n\n\n\n\n\nThere are residence requirements for postgraduate research funding from Engineering and Physical Sciences Research Council (EPSRC). UKRI-funded studentships are open to UK (home) and international students. To be considered a ‘home’ student, you must meet one of the following criteria set out by UKRI:\n\nbe a UK national\nhave settled status\nhave pre-settled status\nhave indefinite leave to remain or enter.\n\nAdditionally, you will need to meet specified residency requirements. The decision about fee status will be taken by the host university before a formal offer is made. If a candidate does not meet any of the above criteria, they will be classified as an international student. International applicants are eligible for tuition fees at the UK rate and a stipend at the UKRI rate. Some scholarships to cover the difference to full overseas tuition rates may be available and are given out on a competitive basis. However, there are restrictions on the number of overseas applicants funded through the CDT.\nWe encourage applications from international candidates, but please be aware that there is typically strong competition within universities for this limited funding.\nNormally, to be eligible for a full award from the EPSRC, a student must a) have no restrictions on how long they can stay in the UK and b) have been ordinarily resident in the UK for at least 3 years prior to the start of the studentship. For more details visit the UKRI website.\n\n\n\n\n\n\n\n\n\nNoteHow do I apply?\n\n\n\n\n\nThe application procedure consists of 4 stages: The Online Application, Interview, Project Matching, and pro-forma application for document and fee status check. To start the application please see the information provided here.\n\n\n\n\n\n\n\n\n\nNoteDo I need to submit a research proposal or choose supervisor when I apply?\n\n\n\n\n\nYou do not need to submit a proposal when you apply. We recruit for fit to CDT in the first instance. If you pass the interview stage of the application process, you will have the opportunity to learn more about our projects and supervisors and will meet potential supervisors one on one during our supervisor matching process.\n\n\n\n\n\n\n\n\n\nNoteI haven’t yet graduated from my current university course, can I still apply?\n\n\n\n\n\nYes. At the initial application stage we will ask you about qualifications you have already achieved, your current studies and predicted grades. If successful at interview and project matching, you would be made an offer which is conditional upon the outcome of your current studies.\n\n\n\n\n\n\n\n\n\nNoteDo I need to upload references when I apply?\n\n\n\n\n\nWe do not ask for references at the initial application stage. If you reach the offer stage, you will then be asked to supply references. References will be submitted after project matching, directly to UCL or Imperial, with your pro-forma application.\n\n\n\n\n\n\n\n\n\nNoteWhen will the interviews take place?\n\n\n\n\n\nFor all relevant application deadlines please see the information under How to apply.\n\n\n\n\n\n\n\n\n\nNoteWhen will I know if my application has been successful?\n\n\n\n\n\nShould you be invited to interview, we would aim to inform you of the outcome of the interview within a week."
   },
   {
-    "objectID": "students/bryce_shirley.html#interests",
-    "href": "students/bryce_shirley.html#interests",
-    "title": "Bryce Shirley",
-    "section": "Interests",
-    "text": "Interests\n      \n        Inverse Problems        Computational Imaging        HPC        Salsa Dancing        Trail Running        Hiking"
+    "objectID": "student_list.html",
+    "href": "student_list.html",
+    "title": "Current CCMI Students",
+    "section": "",
+    "text": "Ross Ah-Weng\n\n    Ammar Ali\n\n    Anastasia Chanbour\n\n    Louis Clare\n\n    Divij Ghose\n\n    Kelan Gray\n\n    Anees Hussain\n\n    Stefanos Ioannou\n\n    Maciej Kaczorek\n\n    Miguel Lara-Rangel\n\n    Callum Lau\n\n    Oliver Nash\n\n    Shany Neeman\n\n    Lewis O'Donnell\n\n    Lucas Pigott\n\n    Skye Purchase\n\n    Charlotte Savage\n\n    Bryce Shirley\n\n    Jordan Simbananiye\n\n    Ben Stewart\n\n    Advaith Velavan\n\n\nNo matching items"
   },
   {
-    "objectID": "students/bryce_shirley.html#education",
-    "href": "students/bryce_shirley.html#education",
-    "title": "Bryce Shirley",
+    "objectID": "students/callum_lau.html",
+    "href": "students/callum_lau.html",
+    "title": "Callum Lau",
+    "section": "",
+    "text": "PhD student in Department of Mathematics, UCL. Currently exploring applications of Rough Path theory in generative modelling."
+  },
+  {
+    "objectID": "students/callum_lau.html#education",
+    "href": "students/callum_lau.html#education",
+    "title": "Callum Lau",
     "section": "Education",
-    "text": "Education\n      University of Nottingham | Nottingham, UKMMath Mathematics | Sept 2018 – June 2022"
+    "text": "Education\n      University College London | London, UKMSc Computational Statistics and Machine Learning | Sept 2019 – Sept 2020\n      Durham University | Durham, UKBSc Mathematics | June 2016 – Sept 2019"
   },
   {
-    "objectID": "students/jordan_simbananiye.html",
-    "href": "students/jordan_simbananiye.html",
-    "title": "Jordan Simbananiye",
+    "objectID": "students/ross_ah-weng.html",
+    "href": "students/ross_ah-weng.html",
+    "title": "Ross Ah-Weng",
     "section": "",
-    "text": "I’ve worked as a software engineer for almost a decade, building distributed systems, Machine Learning Infrastructure, data pipelines, and research tooling. I’m currently a PhD student, working with Matthew Graham and Samuel Livingstone on geometry-aware Monte Carlo methods for statistical inference. I’m a father of two, so outside of research I’m often rolling around and playing with my kids"
+    "text": "I’m interested in floating-point pathologies in the statistics of simulated chaotic dynamical systems, supervised by Peter Coveney.\nGenerally reading around computational methods in dynamical systems, ergodic theory and statistical mechanics."
   },
   {
-    "objectID": "students/jordan_simbananiye.html#research_interests",
-    "href": "students/jordan_simbananiye.html#research_interests",
-    "title": "Jordan Simbananiye",
-    "section": "Research Interests",
-    "text": "Research Interests\n      \n        Monte Carlo methods        Stochastic Approximation        Geometric Inference        Dynamical Systems"
-  },
-  {
-    "objectID": "students/jordan_simbananiye.html#personal_interests",
-    "href": "students/jordan_simbananiye.html#personal_interests",
-    "title": "Jordan Simbananiye",
-    "section": "Personal Interests",
-    "text": "Personal Interests\n      \n        Manga + Anime        Football        Basketball"
-  },
-  {
-    "objectID": "students/jordan_simbananiye.html#education",
-    "href": "students/jordan_simbananiye.html#education",
-    "title": "Jordan Simbananiye",
-    "section": "Education",
-    "text": "Education\n      University of Southampton | Southampton, UKMPhys Physics | Sept 2013 – July 2017"
-  },
-  {
-    "objectID": "students/louis_clare.html",
-    "href": "students/louis_clare.html",
-    "title": "Louis Clare",
-    "section": "",
-    "text": "Louis’ research interests are in active matter, mechanobiology and mathematical biology as a whole.\nHe is passionate about combining theory and computation to create usable software which sheds light on the mathematics behind biological processes"
-  },
-  {
-    "objectID": "students/louis_clare.html#interests",
-    "href": "students/louis_clare.html#interests",
-    "title": "Louis Clare",
+    "objectID": "students/ross_ah-weng.html#interests",
+    "href": "students/ross_ah-weng.html#interests",
+    "title": "Ross Ah-Weng",
     "section": "Interests",
-    "text": "Interests\n      \n        Mathematical Biology        Active Matter        Outreach"
+    "text": "Interests\n      \n        Playing jazz/classical music        Climbing        Cooking + food in general"
   },
   {
-    "objectID": "students/louis_clare.html#publications",
-    "href": "students/louis_clare.html#publications",
-    "title": "Louis Clare",
+    "objectID": "students/ross_ah-weng.html#education",
+    "href": "students/ross_ah-weng.html#education",
+    "title": "Ross Ah-Weng",
+    "section": "Education",
+    "text": "Education\n      Imperial College London | London, UKMSci in Mathematics | Sept 2021 – June 2025"
+  },
+  {
+    "objectID": "students/shany_neeman.html",
+    "href": "students/shany_neeman.html",
+    "title": "Shany Neeman",
+    "section": "",
+    "text": "Shany is a data scientist with extensive industry experience who has chosen to expand her expertise through computational research. Her PhD research focuses on developing neural operators for solving high-frequency problems in acoustics."
+  },
+  {
+    "objectID": "students/shany_neeman.html#interests",
+    "href": "students/shany_neeman.html#interests",
+    "title": "Shany Neeman",
+    "section": "Interests",
+    "text": "Interests\n      \n        Numerical Analysis        PINNS        Fast Solvers        Low Rank Approximations"
+  },
+  {
+    "objectID": "students/shany_neeman.html#publications",
+    "href": "students/shany_neeman.html#publications",
+    "title": "Shany Neeman",
     "section": "Publications",
-    "text": "Publications\n      R. Mok, F. Akhtar, L. Clare, C. Li, J. Ida, L. Ross, M. Campanelli. Using large language models for grading in education: an applied test for physics (2025), Physics Education 60(3), 10.1088/1361-6552/adb92b."
+    "text": "Publications\n      Shany Neeman, Haim Avron, Petros Drineas. Low-rank updates of matrix square roots (2022), Numerical Linear Algebra With Application 31."
   },
   {
-    "objectID": "students/louis_clare.html#education",
-    "href": "students/louis_clare.html#education",
-    "title": "Louis Clare",
+    "objectID": "students/shany_neeman.html#education",
+    "href": "students/shany_neeman.html#education",
+    "title": "Shany Neeman",
     "section": "Education",
-    "text": "Education\n      University College London | London, UKBSc in Theoretical Physics | Sept 2021 – June 2024\n      Imperial College London | London, UKMSc in Applied Mathematics | Oct 2024 – September 2025"
+    "text": "Education\n      Technion | Haifa, IsraelBSc in Computer Science | Sept 2009 – June 2013\n      Tel Aviv University | Tel Aviv, IsraelMSc in Applied Mathematics | Sept 2016 – May 2022"
   },
   {
-    "objectID": "students/ben_stewart.html",
-    "href": "students/ben_stewart.html",
-    "title": "Ben Stewart",
+    "objectID": "students/anees_hussain.html",
+    "href": "students/anees_hussain.html",
+    "title": "Anees Hussain",
     "section": "",
-    "text": "Ben is a PhD student in the Computational Optimisation Group at Imperial College London, focusing on probabilistic machine learning for dynamic systems (initially Neural ODEs) with downstream applications to chemical experiment design - including small molecule synthesis and small-scale biomanufacturing - in collaboration with Merck & Co. He is passionate about accelerating scientific discovery through data-driven and physics-driven computational models. He holds an MSc in Chemistry from the University of York, which included a year of research in the University of Sydney’s quantum computing lab."
+    "text": "UCL Mathematics PhD student under Prof. Timo Betcke and Prof. Martin Benning.\nCurrently working with Neural Operators."
   },
   {
-    "objectID": "students/ben_stewart.html#interests",
-    "href": "students/ben_stewart.html#interests",
-    "title": "Ben Stewart",
+    "objectID": "students/anees_hussain.html#interests",
+    "href": "students/anees_hussain.html#interests",
+    "title": "Anees Hussain",
     "section": "Interests",
-    "text": "Interests\n      \n        AI for science        Simulating nature        Quantum Computing        Economics & investing        Venture capital        Various sports"
+    "text": "Interests\n      \n        Quantitative Finance"
   },
   {
-    "objectID": "students/ben_stewart.html#publications",
-    "href": "students/ben_stewart.html#publications",
-    "title": "Ben Stewart",
+    "objectID": "students/anees_hussain.html#education",
+    "href": "students/anees_hussain.html#education",
+    "title": "Anees Hussain",
+    "section": "Education",
+    "text": "Education\n      University College London | London, UKMSc Computational Finance | Sept 2023 – Aug 2024\n      Queen Mary University of London | London, UKBSc Mathematics and Statistics | Sept 2018 – Aug 2021"
+  },
+  {
+    "objectID": "students/ammar_ali.html",
+    "href": "students/ammar_ali.html",
+    "title": "Ammar Ali",
+    "section": "",
+    "text": "Ammar Ali is a PhD student at Imperial College London working in the OptiML PSE group. He is currently working on using multi-agent LLMs for chemical lab management assistance in collaboration with BASF."
+  },
+  {
+    "objectID": "students/ammar_ali.html#education",
+    "href": "students/ammar_ali.html#education",
+    "title": "Ammar Ali",
+    "section": "Education",
+    "text": "Education\n      University of Manchester | Manchester, UKMEng in Chemical Engineering | Sept 2021 – June 2025"
+  },
+  {
+    "objectID": "students/lucas_pigott.html",
+    "href": "students/lucas_pigott.html",
+    "title": "Lucas Pigott",
+    "section": "",
+    "text": "Within my project, I am developing robust multi-fidelity, multi-objective Bayesian inference methods for the optimisation of image-based sensor placement in fusion validation experiments. These optimisations will use a multi-physics simulation as input and output an array of image-based diagnostics and their positions along with predicted measurement uncertainties.\nOutside of my studies, I am a member of the Imperial College Symphony Orchestra and the university poker society."
+  },
+  {
+    "objectID": "students/lucas_pigott.html#interests",
+    "href": "students/lucas_pigott.html#interests",
+    "title": "Lucas Pigott",
+    "section": "Interests",
+    "text": "Interests\n      \n        Violin        Football        Volleyball        Reading"
+  },
+  {
+    "objectID": "students/lucas_pigott.html#education",
+    "href": "students/lucas_pigott.html#education",
+    "title": "Lucas Pigott",
+    "section": "Education",
+    "text": "Education\n      University of Bath | Bath, UKBSc in Natural Sciences with Study Year Abroad | Sept 2021 – June 2025\n      University of North Carolina at Greensboro | North Carolina, USAStudy Year Abroad in Mathematics and Computer Science | Sept 2023 – June 2024"
+  },
+  {
+    "objectID": "students/skye_purchase.html",
+    "href": "students/skye_purchase.html",
+    "title": "Skye Purchase",
+    "section": "",
+    "text": "I am interested in AI safety focusing on alignment and interpretability. I am currently focusing on aligning diffusion models to physics simulations and general spatio-temporal data.\nOutside of academia I am a member of the Imperial Ceilidh band and run my own folk dancing session Oval English Country Dance. I love climbing, gardening, crocheting and am an avid believer in visible mending."
+  },
+  {
+    "objectID": "students/skye_purchase.html#interests",
+    "href": "students/skye_purchase.html#interests",
+    "title": "Skye Purchase",
+    "section": "Interests",
+    "text": "Interests\n      \n        Folk dance and music        Climbing        Crochet and cross stitch        Open source development        Gardening"
+  },
+  {
+    "objectID": "students/skye_purchase.html#publications",
+    "href": "students/skye_purchase.html#publications",
+    "title": "Skye Purchase",
     "section": "Publications",
-    "text": "Publications\n      V. C. Olaya-Agudelo*, B. Stewart*, et al. Simulating open-system molecular dynamics on analog quantum computers (2025), Physical Review Research 7(2), 23215, 10.1103/PhysRevResearch.7.023215, (*equal contribution).\n      P. B. Karadakov, B. Stewart, D. L. Cooper. Magnetic Shielding Analysis of Bonding in [1.1.1]Propellane (2023), The Journal of Physical Chemistry A 127(4), 861–869, 10.1021/acs.jpca.2c06450."
+    "text": "Publications\n      S. Purchase, Y. Zhao, R. D. Mullins. Revisiting Embeddings for Graph Neural Networks (2022), Learning on Graphs Conference, 10.48550/arXiv.2209.09338."
   },
   {
-    "objectID": "students/ben_stewart.html#education",
-    "href": "students/ben_stewart.html#education",
-    "title": "Ben Stewart",
+    "objectID": "students/skye_purchase.html#education",
+    "href": "students/skye_purchase.html#education",
+    "title": "Skye Purchase",
     "section": "Education",
-    "text": "Education\n      University of Sydney | Sydney, NSW, AustraliaMSc Research Placement | 2022 – 2023\n      University of York | York, UKMSc (Integrated) in Chemistry | 2019 – 2023"
+    "text": "Education\n      University of Cambridge | Cambridge, UKBA in Computer Science | Sept 2020 – June 2023\n      University College London | London, UKMSc in Machine Learning | Sept 2024 – Sept 2025"
   },
   {
-    "objectID": "students/maciej_Kaczorek.html",
-    "href": "students/maciej_Kaczorek.html",
-    "title": "Maciej Kaczorek",
+    "objectID": "students/miguel_lara.html",
+    "href": "students/miguel_lara.html",
+    "title": "Miguel Lara-Rangel",
     "section": "",
-    "text": "Maciej Kaczorek is a current CCMI CDT PhD student. He graduated from University College London with an MSc degree in Machine Learning. Currently, Maciej is working with Martin Benning and Nicholas Lesica on Improving impaired hearing through sound reconstruction from neural activity patterns.\nOutside academia he’s interested in electronic music and speciality coffee."
+    "text": "I am a PhD student working on uncertainty-aware AI for informed decision-making, with a focus on applications in climate and finance. I have several years of experience implementing and leading applied AI projects across banking, financial risk, and pharma, including work on statistical model governance and model risk (regulation). In parallel, I like to contribute to initiatives that expand AI literacy, education, and policy capacity in emerging markets."
   },
   {
-    "objectID": "students/maciej_Kaczorek.html#interests",
-    "href": "students/maciej_Kaczorek.html#interests",
-    "title": "Maciej Kaczorek",
+    "objectID": "students/miguel_lara.html#interests",
+    "href": "students/miguel_lara.html#interests",
+    "title": "Miguel Lara-Rangel",
     "section": "Interests",
-    "text": "Interests\n      \n        Machine Learning        Neuroscience        Inverse Problems        Audio Processing"
+    "text": "Interests\n      \n        Foundational AI and learning theory        Uncertainty quantification and probabilistic machine learning        Model risk management, AI regulation and accountability        AI for climate and environmental decision-making        Quantitative finance and risk management        Philosophy and history"
   },
   {
-    "objectID": "students/maciej_Kaczorek.html#publications",
-    "href": "students/maciej_Kaczorek.html#publications",
-    "title": "Maciej Kaczorek",
+    "objectID": "students/miguel_lara.html#publications",
+    "href": "students/miguel_lara.html#publications",
+    "title": "Miguel Lara-Rangel",
     "section": "Publications",
-    "text": "Publications\n      P. Arina, D. Ferrari, M. R. Kaczorek, N. Tetlow, A. Dewar, R. Stephens, D. Martin, R. Moonesinghe, M. Singer, J. Whittle, E. B. Mazomenos. Assessing perioperative risks in a mixed elderly surgical population using machine learning: A multi-objective symbolic regression approach to cardiorespiratory fitness derived from cardiopulmonary exercise testing (2025), PLOS Digital Health 4(5), 10.1371/journal.pdig.0000851.\n      P. Arina, J. Whittle, M. R. Kaczorek, D. Ferrari, N. Tetlow, A. Dewar, R. Stephens, D. Martin, S. R. Moonesinghe, E. B. Mazomenos, M. Singer. Metabolic Flexibility as a Candidate Mechanism for the Development of Postoperative Morbidity (2025), Anesthesia & Analgesia 141(5), 1078–1088, 10.1213/ANE.0000000000007494.\n      P. Arina, M. R. Kaczorek, D. A. Hofmaenner, W. Pisciotta, P. Refinetti, M. Singer, E. B. Mazomenos, J. Whittle. Prediction of Complications and Prognostication in Perioperative Medicine: A Systematic Review and PROBAST Assessment of Machine Learning Tools (2024), Anesthesiology 140(1), 85–101, 10.1097/ALN.0000000000004764."
+    "text": "Publications\n      J. M. Lara-Rangel, et al.. Exploring Pseudo-Token Approaches in Transformer Neural Processes (2025), AABI 2025.\n      J. M. Lara-Rangel, et al.. Learning to Forget with Hypernetworks (2024), AdvML-Frontiers @ NeurIPS 2024.\n      J. M. Lara-Rangel, et al.. On the Limits of Applying Graph Transformers for Brain Connectome Classification (2025), ICBINB @ ICLR 2025."
   },
   {
-    "objectID": "students/maciej_Kaczorek.html#education",
-    "href": "students/maciej_Kaczorek.html#education",
-    "title": "Maciej Kaczorek",
+    "objectID": "students/miguel_lara.html#education",
+    "href": "students/miguel_lara.html#education",
+    "title": "Miguel Lara-Rangel",
     "section": "Education",
-    "text": "Education\n      University College London | London, UKBEng Electronic and Electrical Engineering | Sept 2019 – July 2022\n      University College London | London, UKMSc Data Science and Machine Learning | Sept 2023 – Sept 2024"
+    "text": "Education\n      University of Cambridge | Cambridge, UKMPhil in Machine Learning and Machine Intelligence | 2023 – 2024\n      Benemérita Universidad Autónoma de Puebla | Puebla, MexicoBSc in Actuarial Science | 2016 – 2020"
   },
   {
-    "objectID": "students/advaith_velavan.html",
-    "href": "students/advaith_velavan.html",
-    "title": "Advaith Velavan",
+    "objectID": "students/divij_ghose.html",
+    "href": "students/divij_ghose.html",
+    "title": "Divij Ghose",
     "section": "",
-    "text": "I am working on building novel numerical methods to solve mean-field games in a high-dimensional setting with Dr. Dante Kalise."
+    "text": "I am working with Prof. Colin Cotter on PDE-driven Digital Twins and Uncertainty Quantification using the Firedrake platform."
   },
   {
-    "objectID": "students/advaith_velavan.html#interests",
-    "href": "students/advaith_velavan.html#interests",
-    "title": "Advaith Velavan",
+    "objectID": "students/divij_ghose.html#interests",
+    "href": "students/divij_ghose.html#interests",
+    "title": "Divij Ghose",
     "section": "Interests",
-    "text": "Interests\n      \n        Numerical analysis        ML for Differential Equations        Tennis"
+    "text": "Interests\n      \n        Scientific Computing        Uncertainty Quantification"
   },
   {
-    "objectID": "students/advaith_velavan.html#education",
-    "href": "students/advaith_velavan.html#education",
-    "title": "Advaith Velavan",
-    "section": "Education",
-    "text": "Education\n      Imperial College London | London, UKMSci Mathematics | Oct 2020 – Jun 2025"
-  },
-  {
-    "objectID": "students/anastasia_chanbour.html",
-    "href": "students/anastasia_chanbour.html",
-    "title": "Anastasia Chanbour",
-    "section": "",
-    "text": "I am part of the Firedrake project. My research focusses on developping software abstractions for coupling Lagrangian particle models with finite-element PDE solvers, particularly in the context of nuclear fusion simulations. I am jointly supervised by the UK Atomic Energy Authority (UKAEA) and Prof. David Ham at Imperial College London.\nOutside my research, I am interested in foundational topics in computer science, including language design, compilers and software verification methods."
-  },
-  {
-    "objectID": "students/anastasia_chanbour.html#interests",
-    "href": "students/anastasia_chanbour.html#interests",
-    "title": "Anastasia Chanbour",
-    "section": "Interests",
-    "text": "Interests\n      \n        Video games        Staying active (running and gym)"
-  },
-  {
-    "objectID": "students/anastasia_chanbour.html#education",
-    "href": "students/anastasia_chanbour.html#education",
-    "title": "Anastasia Chanbour",
-    "section": "Education",
-    "text": "Education\n      Imperial College London | London, UKMSc Advanced Computing | Sept 2024 – Sept 2025\n      London School of Economics and Political Science | London, UKBSc Mathematics with Economics | Sept 2019 – Sept 2022"
-  },
-  {
-    "objectID": "students/ollie_nash.html",
-    "href": "students/ollie_nash.html",
-    "title": "Oliver Nash",
-    "section": "",
-    "text": "Oliver’s PhD focuses on inference & inverse problems for stochastic interacting particle systems. He is supervised by Professor Grigorios Pavliotis and Dr Nikolas Kantas. Previous research has focused on small noise limits of SDEs & PINNs.\nHe is an Imperial Sports Scholar for Fencing currently ranked 32 for Men’s foil in the UK."
-  },
-  {
-    "objectID": "students/ollie_nash.html#interests",
-    "href": "students/ollie_nash.html#interests",
-    "title": "Oliver Nash",
-    "section": "Interests",
-    "text": "Interests\n      \n        Stochastic analysis        Applied PDE theory        Numerical analysis        Statistical inference"
-  },
-  {
-    "objectID": "students/ollie_nash.html#publications",
-    "href": "students/ollie_nash.html#publications",
-    "title": "Oliver Nash",
+    "objectID": "students/divij_ghose.html#publications",
+    "href": "students/divij_ghose.html#publications",
+    "title": "Divij Ghose",
     "section": "Publications",
-    "text": "Publications\n      Y. Zhu, Z. Li, D. Shi, L. Thompson, O. Nash, J. M. Lara Rangel, S. Li, B. Chen, R. Zhu, Q. Meng, H. Ni. SPDEBench: An Extensive Benchmark for Learning Stochastic PDEs (2026), 10.48550/arXiv.2505.18511."
+    "text": "Publications\n      T. Anandh, D. Ghose, H. Jain, S. Ganesan. FastVPINNs: Tensor-driven acceleration of VPINNs for complex geometries (2025), SIAM Journal on Scientific Computing (SISC) 47(3), C578–C600.\n      T. Anandh, D. Ghose, A. Tyagi, A. Gupta, S. Sarkar, S. Ganesan. An efficient hp-Variational PINNs framework for incompressible Navier-Stokes equations (2025), arXiv preprint arXiv:2409.04143.\n      T. Anandh, D. Ghose, S. Ganesan. FastVPINNs: An efficient tensor-based Python library for solving partial differential equations using hp-Variational Physics Informed Neural Networks (2024), Journal of Open Source Software 9(99).\n      D. Ghose, T. Anandh, H. Jain, P. Sunkad, S. Ganesan. Improving hp-variational physics-informed neural networks for steady-state convection-dominated problems (2025), Computer Methods in Applied Mechanics and Engineering (CMAME) 438."
   },
   {
-    "objectID": "students/ollie_nash.html#education",
-    "href": "students/ollie_nash.html#education",
-    "title": "Oliver Nash",
+    "objectID": "students/divij_ghose.html#education",
+    "href": "students/divij_ghose.html#education",
+    "title": "Divij Ghose",
     "section": "Education",
-    "text": "Education\n      PSL - Dauphine & ENS | Paris, FranceM2 in Theoretical and applied mathematics | Sept 2023 – Sept 2024\n      Durham University | Durham, UKMMath in mathematics | Sep 2019 – Jul 2023"
+    "text": "Education\n      College of Engineering Pune | Pune, IndiaB.Tech (Hons.) in Mechanical Engineering | Sept 2015 – June 2019"
   },
   {
-    "objectID": "students/lewis_odonnell.html",
-    "href": "students/lewis_odonnell.html",
-    "title": "Lewis O’Donnell",
+    "objectID": "students/kelan_gray.html",
+    "href": "students/kelan_gray.html",
+    "title": "Kelan Gray",
     "section": "",
-    "text": "Lewis is a PhD student in the Sustainability and Machine Learning Group at UCL supervised by Marc Deisenroth. He is focused on building a purely data driven machine learning model with the experimental data from the JET Tokamak fusion reactor. This envolves research into generative modelling, time series analysis, GNNs, transformers and physics informed approaches. His research is part-funded by UKAEA, with industry supervison from Samuel Jackson.\nIn addition to his PhD, Lewis is a keen cricketer; he currently plays for the Scotland A side and is a recipient of the UCL Elite Athletes Scholarship."
+    "text": "Hello! My name is Kelan. I am a PhD student in the Department of Mathematics at Imperial College London, supervised by Nicolas Boullé and Matthew Colbrook. My main research focus is the development of data-driven methods for partial differential equations, particularly through the lens of Koopman operators."
   },
   {
-    "objectID": "students/lewis_odonnell.html#interests",
-    "href": "students/lewis_odonnell.html#interests",
-    "title": "Lewis O’Donnell",
+    "objectID": "students/kelan_gray.html#interests",
+    "href": "students/kelan_gray.html#interests",
+    "title": "Kelan Gray",
     "section": "Interests",
-    "text": "Interests\n      \n        ML for Fusion        Scientific Machine Learning        Generative Modelling        Sports        Coffee"
+    "text": "Interests\n      \n        Climbing        Guitar"
   },
   {
-    "objectID": "students/lewis_odonnell.html#publications",
-    "href": "students/lewis_odonnell.html#publications",
-    "title": "Lewis O’Donnell",
+    "objectID": "students/kelan_gray.html#publications",
+    "href": "students/kelan_gray.html#publications",
+    "title": "Kelan Gray",
     "section": "Publications",
-    "text": "Publications\n      J. Burge, L. O’Donnell, B. Moseley. Discovering and modelling dynamics on latent manifolds with neural geodesic flows (2025), Differentiable Systems and Scientific Machine Learning NeurIPS Workshop."
+    "text": "Publications\n      K. Gray, F. Brown, N. Boullé, M. J. Colbrook. Deep Embedded Multiplicative DMD for Algebra-Preserving Koopman Learning (2026), arXiv preprint, arXiv:2606.05131."
   },
   {
-    "objectID": "students/lewis_odonnell.html#education",
-    "href": "students/lewis_odonnell.html#education",
-    "title": "Lewis O’Donnell",
+    "objectID": "students/kelan_gray.html#education",
+    "href": "students/kelan_gray.html#education",
+    "title": "Kelan Gray",
     "section": "Education",
-    "text": "Education\n      Imperial College London | London, UKMSc Applied Mathematics (Scientific Computing and Machine Learning) | 2024 – 2025\n      Durham University | Durham, UKBSc Mathematics and Physics | 2020 – 2023"
-  },
-  {
-    "objectID": "students/charlotte_savage.html",
-    "href": "students/charlotte_savage.html",
-    "title": "Charlotte Savage",
-    "section": "",
-    "text": "I am a recovering Law graduate/start up product owner/data scientist working on improving image quantification methods in brain-focused Positron Emission Tomography (PET), supervised by Prof. Kris Thielemans at UCL.\nOutside of academia, I love theatre, running, live music, and art (except pointillism)."
-  },
-  {
-    "objectID": "students/charlotte_savage.html#education",
-    "href": "students/charlotte_savage.html#education",
-    "title": "Charlotte Savage",
-    "section": "Education",
-    "text": "Education\n      King’s College LondonLLB (Hons) Law with European Legal Studies\n      University of the Witwatersrand | Johannesburg, South AfricaBSc (Hons) Computational & Applied Mathematics | \n      University College LondonMSc Scientific & Data Intensive Computing"
+    "text": "Education\n      University of Amsterdam | Amsterdam, NetherlandsMsc Mathematics | Sept 2023 – Jul 2025\n      University of Manchester | Manchester, UKBsc in Mathematics with Computer Science | Sep 2020 – Jul 2023"
   },
   {
     "objectID": "training/training.html",
