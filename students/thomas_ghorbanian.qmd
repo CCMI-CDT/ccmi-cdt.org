@@ -1,0 +1,20 @@
+---
+name: "Thomas"
+surname: "Ghorbanian"
+github: thomasgho
+info:
+  - "I'm trying to change how AI for science is done by building it around theorem provers like Lean. My work runs through the whole scientific software stack, from numerical methods and high-performance computing to compilers and systems."
+research_interests:
+  - Scientific and high-performance computing
+  - Formal methods and theorem proving
+  - Programming languages, compilers and systems
+  - AI for science
+education:
+  - institution: University College London
+    location: London, UK
+    degree: MSci Physics
+    startdate: Sept 2017
+    enddate: Sept 2021
+---
+
+{{< academic-webpage >}}
