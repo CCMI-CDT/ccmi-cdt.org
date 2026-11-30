@@ -2,7 +2,14 @@
 
 This repository hosts the [CCMI CDT website](https://ccmi-cdt.org).
 
-## Previewing locally
+## Editing the website
+Details of how to make common changes to the website are outlined in the [contributor guide](CONTRIBUTING.md).
+
+Changes can be made by either pushing to a new branch on this repository, or by forking the repository and making changes on the fork.
+All CCMI students should have permissions to push new branches to this repo -- if you don't have this permission but should, please
+talk to [Matthew Scroggs](https://github.com/mscroggs).
+
+### Previewing changes locally
 To preview the website locally install [Quarto](https://quarto.org/) (a static site generator with quite powerful features to integrate formulas, program outputs or other scientific content).
 To view the site run the follwing command in the website directory:
 
@@ -12,6 +19,7 @@ quarto preview
 
 Alternatively, you can install VS Code's Quarto plugin and use its preview function.
 
+If you are using an older version of quarto, you may need to remove the file CLAUDE.md locally in order to get the website to build.
 
 ## License
 Code included in the [_extensions](_extensions) folder is licensed under the license included in each folder.
