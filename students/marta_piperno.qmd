@@ -1,0 +1,32 @@
+---
+name: "Marta"
+surname: "Piperno"
+image: ../static/people/students/marta_piperno.jpg
+homepage: martapip/martapip.github.io
+github: MartaPip
+linkedin: marta-piperno-786067234
+info:
+  - "Marta is a PhD student in the [Fundamentals of Statistical Machine Learning](https://fsml-ucl.github.io/) group at UCL.
+    She is supervised by François-Xavier Briol, Matt Graham, Jeremias Knoblauch and Louis Sharrock."
+  - "Prior to starting her PhD, she worked for two years as a Mathematical Consultant.
+    During her studies, she also gained experience as a Data Analytics intern in the reinsurance sector and as a research assistant in the Reasoned AI."
+
+interests:
+  - Watching musical
+  - K-POP dancing
+  - Reading
+
+education:
+  - institution: Techinical University of Munich - TUM
+    location: Munich, Germany
+    degree: MSc in Mathematics
+    startdate: Oct 2021
+    enddate: April 2024
+  - institution: Sapienza University of Rome
+    location: Rome, Italy
+    degree: BSc in Mathematics
+    startdate: Sept 2018
+    enddate: July 2021
+---
+
+{{< academic-webpage >}}

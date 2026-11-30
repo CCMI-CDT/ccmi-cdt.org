@@ -1,0 +1,30 @@
+---
+name: "Tamsin"
+surname: "Giltinan"
+image: ../static/people/students/tamsin_giltinan.jpg
+
+github: Tamsingil
+linkedin: tamsin-giltinan-795311308
+
+info:
+  - "Imperial Mathematics PhD student under Prof. Dante Kalise."
+  - "Currently working on inverse optimal control for collective dynamics."
+interests:
+  - Optimisation
+  - PDEs
+  - Optimal control
+  - Ballet 
+  - Gluten-free food
+
+education:
+  - institution: University College Cork
+    location: Cork, Ireland
+    degree: Bsc Mathematical Sciences
+    startdate: Sept 2022
+    enddate: May 2026
+
+  
+
+---
+
+{{< academic-webpage >}}
