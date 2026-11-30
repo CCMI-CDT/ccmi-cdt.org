@@ -1,0 +1,19 @@
+---
+name: "Kian"
+surname: "Makela"
+info:
+  - "My research focuses on developing generative and data-driven machine learning methods for catalyst discovery, in collaboration with Toyota Motor Europe. In particular, I am interested in probabilistic modelling, generative models and active learning to accelerate the discovery and optimisation of heterogeneous catalysts, reducing reliance on expensive atomistic simulations and experiments."
+education:
+  - institution: University College London
+    location: London, UK
+    degree: MSc Machine Learning
+    startdate: Sept 2025
+    enddate: Sept 2026
+  - institution: Durham University
+    location: Durham, UK
+    degree: BSc Mathematics
+    startdate: Sept 2022
+    enddate: Jun 2025
+---
+
+{{< academic-webpage >}}
