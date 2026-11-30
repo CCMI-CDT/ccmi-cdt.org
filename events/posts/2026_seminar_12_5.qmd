@@ -2,7 +2,7 @@
 title: "Seminar on high order PDE solvers"
 event_date: "05/12/2026"
 summary: "Prof Adrianna Gillman discusses fast and accurate high-order solvers for oscillatory PDEs."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** Function space, UCL AI Centre, 90 High Holborn, London WC1V 6BH

@@ -2,7 +2,6 @@
 title: "CCMI Online Open Day"
 event_date: "11/13/2024"
 summary: "We are organising an online open day to get to know the CDT, our research and how the application process works."
-categories: [News]
 ---
 
 On 13 November we will organise an open day from 3pm to 4:30pm GMT. This will be an online event where you can meet the CDT team,

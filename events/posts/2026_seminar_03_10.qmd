@@ -2,7 +2,7 @@
 title: "Seminar on blood flow simulations"
 event_date: "03/10/2026"
 summary: "Prof Fernandez discusses modelling approaches for bloodflow simulations in the heart."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** Function space, UCL AI Centre, 90 High Holborn, London WC1V 6BH

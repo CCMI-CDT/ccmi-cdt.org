@@ -2,7 +2,7 @@
 title: "Seminar on randomized algorithms in numerical linear algebra"
 event_date: "01/27/2026"
 summary: "Prof Stefan Guettel is discussing applications of randomized linear algebra."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** CHEM C660, Imperial. South Kensington Campus

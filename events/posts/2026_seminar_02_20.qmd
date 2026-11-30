@@ -2,7 +2,7 @@
 title: "Seminar on learning functions from representations"
 event_date: "02/24/2026"
 summary: "Prof Rima Alaifari is discussing how to recover and learn functions from observations."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** CHEM 637, Imperial. South Kensington Campus
