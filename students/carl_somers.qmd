@@ -15,7 +15,7 @@ education:
 
   - institution: University College Dublin
     location: Dublin, Ireland
-    degree: BSc in Economics
+    degree: BSc Economics
 
 
 ---
