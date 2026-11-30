@@ -51,6 +51,9 @@ return {
     if not isEmpty(meta["bluesky"]) then
        content = content .. "      <a href=\"https://bsky.app/profile/" .. pandoc.utils.stringify(meta["bluesky"]) .. "\" class=\"about-link\"><i class=\"fa-brands fa-bluesky\"></i> Bluesky</span></a>\n"
     end
+    if not isEmpty(meta["scholar"]) then
+       content = content .. "      <a href=\"https://scholar.google.com/citations?user=" .. pandoc.utils.stringify(meta["scholar"]) .. "\" class=\"about-link\"><i class=\"fa-brands fa-google-scholar\"></i> Google Scholar</span></a>\n"
+    end
     content = content .. "    </div>\n"
     content = content .. "  </div>\n"
     content = content .. "  <div class=\"about-contents\"><main class=\"content\" id=\"quarto-document-content\">\n"
