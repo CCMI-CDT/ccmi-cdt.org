@@ -5,7 +5,6 @@ image: ../static/people/students/stefanos-ioannou-profile.jpg
 homepage: https://stefanosioannou.github.io/
 orcid: https://orcid.org/0000-0002-8315-6793
 github: stefanosIoannou
-bluesky:
 info:
   - "PhD student in Department of Statistics, UCL, exploring probabilistic machine learning."
 
