@@ -11,6 +11,9 @@ repository and making changes on the fork. All CCMI students should have permiss
 new branches to this repo -- if you don't have this permission but should, please talk to 
 [Matthew Scroggs](https://github.com/mscroggs).
 
+Members of the CCMI leadership team are able to merge changes into the main branch of the
+repository, which will put the changes live on the website.
+
 ### Previewing changes locally
 To preview the website locally install [Quarto](https://quarto.org/) (a static site generator 
 with quite powerful features to integrate formulas, program outputs or other scientific 
