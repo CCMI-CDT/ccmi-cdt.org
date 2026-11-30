@@ -1,6 +1,6 @@
 ---
 title: "Seminar on geometric neural operators for weather prediction"
-event_date: "11/03/2026"
+event_date: "2026-11-03"
 summary: "Boris Bonev from NVIDIA and École Polytechnique discusses geometric neural operators for machine learning probabilistic weather prediction."
 categories: [Seminar]
 ---

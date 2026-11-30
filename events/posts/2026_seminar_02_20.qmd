@@ -1,6 +1,6 @@
 ---
 title: "Seminar on learning functions from representations"
-event_date: "02/24/2026"
+event_date: "2026-02-24"
 summary: "Prof Rima Alaifari is discussing how to recover and learn functions from observations."
 categories: [Seminar]
 ---

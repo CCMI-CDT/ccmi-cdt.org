@@ -1,6 +1,6 @@
 ---
 title: "Seminar on chaotic dynamical systems"
-event_date: "01/13/2026"
+event_date: "2026-01-13"
 summary: "Prof Peter Coveny from UCL will talk about conventional and AI based predictions of chaotic dynamical systems."
 categories: [Seminar]
 ---

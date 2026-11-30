@@ -1,6 +1,6 @@
 ---
 title: "Seminar on blood flow simulations"
-event_date: "03/10/2026"
+event_date: "2026-03-10"
 summary: "Prof Fernandez discusses modelling approaches for bloodflow simulations in the heart."
 categories: [Seminar]
 ---

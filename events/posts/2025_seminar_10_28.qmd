@@ -1,6 +1,6 @@
 ---
 title: "Seminar on AI and Scientific Computing"
-event_date: "10/28/2025"
+event_date: "2025-10-28"
 summary: "Prof Petros Koumoutsakos from Harvard University is giving a seminar on AI and Scientific Computing."
 categories: [Seiminar]
 ---

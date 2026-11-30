@@ -1,6 +1,6 @@
 ---
 title: "CCMI Open Day"
-event_date: "11/24/2025"
+event_date: "2025-11-24"
 summary: "We are organising an open day to get to know the CDT, our research and how the application process works."
 ---
 

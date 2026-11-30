@@ -1,6 +1,6 @@
 ---
 title: "Seminar on Low-rank approximation by column subset selection"
-event_date: "11/11/2025"
+event_date: "2025-11-11"
 summary: "Dr Alice Cortinovis from the University of Pisa is presenting new results on low-rank approximations of matrices."
 categories: [Seminar]
 ---

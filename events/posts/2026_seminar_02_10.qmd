@@ -1,6 +1,6 @@
 ---
 title: "Seminar on transformers"
-event_date: "02/10/2026"
+event_date: "2026-02-10"
 summary: "Prof Peyré discusses new results on transformer neural networks."
 categories: [Seminar]
 ---

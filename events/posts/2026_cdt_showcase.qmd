@@ -1,6 +1,6 @@
 ---
 title: "CDT Showcase"
-event_date: "06/10/2026"
+event_date: "2026-06-10"
 summary: "On 10 June 2026 we will have a showcase event to present the research of our students and to celebrate the end of our first year."
 ---
 

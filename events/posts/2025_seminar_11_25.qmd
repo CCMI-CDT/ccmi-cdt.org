@@ -1,6 +1,6 @@
 ---
 title: "Seminar on Scientific Computing"
-event_date: "11/25/2025"
+event_date: "2025-11-25"
 summary: "Prof Joachim Schoeberl from TU Vienna gives a seminar on scientific computing with NGSolve."
 categories: [Seminar]
 ---
