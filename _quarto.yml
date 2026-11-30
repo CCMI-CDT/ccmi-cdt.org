@@ -1,5 +1,14 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!CLAUDE.md"
+    - "!CONTRIBUTING.md"
+    - "!README.md"
+    - "!LICENSE.txt"
+    - "!CNAME"
+
 
 resources:
   - "static/*"
