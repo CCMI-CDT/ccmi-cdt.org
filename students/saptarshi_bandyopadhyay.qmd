@@ -1,0 +1,26 @@
+---
+name: "Saptarshi"
+surname: "Bandyopadhyay"
+image: ../static/people/students/sap.jpg
+homepage: https://sap.page
+orcid: 0009-0008-7189-3906
+github: sap6
+info:
+  - "Hi! I'm a PhD student at UCL, supervised by Prof. Marta Betcke in
+    collaboration with STFC. My research combines machine learning and
+    parallel-in-time methods to speed up simulations of many-body
+    quantum systems."
+interests:
+  - Scientific computing
+  - Machine learning
+  - Video games
+  - Football
+education:
+  - institution: University College London
+    location: London, UK
+    degree: MSci in Mathematics
+    startdate: Sept 2021
+    enddate: June 2025
+---
+
+{{< academic-webpage >}}
