@@ -1,7 +1,6 @@
 ---
 title: "CCMI Online Open Day"
 event_date: "11/11/2026"
-date: "10/09/2026"
 summary: "We are organising an online open day to get to know the CDT, our research and how the application process works."
 categories: [News]
 ---

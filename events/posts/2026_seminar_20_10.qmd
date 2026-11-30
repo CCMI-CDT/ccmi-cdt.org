@@ -1,7 +1,6 @@
 ---
 title: "Seminar on the Planar Pompeiu and Schiffer Conjectures"
 event_date: "10/20/2026"
-date: "10/19/2026"
 summary: "George Stepaniants from Cambridge gives a seminar on a computer assisted counter example to the Planar Pompeiu and Schiffer Conjectures."
 categories: [News]
 ---
