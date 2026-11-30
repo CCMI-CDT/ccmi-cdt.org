@@ -29,7 +29,20 @@ Field                | Required? | Description
 `bluesky`            |           | The student's Bluesky handle
 
 ## Adding a blog post
+[Blog posts](https://ccmi-cdt.org/blog/blog_list.html) can be added by creating a new .qmd file in
+the `blog/posts` directory. This file should begin with YAML formatted information about the
+students between two lines containing only `---`, followed by the content of the blog post in
+markdown format.
 
+The YAML section of the page can include the following fields:
+
+Field        | Required? | Description
+------------ | --------- | -----------
+`title`      | yes       | The title of the blog post
+`author`     | yes       | The author of the blog post
+`date`       | yes       | The date of the blog post in either `YYYY-MM-DD` or `MM/DD/YYYY` format
+`summary`    | yes       | A brief blurb that will be displayed on the [blog main page](https://ccmi-cdt.org/blog/blog_list.html)
+`categories` | yes       | A list of categories that the blog post falls into
 
 ## Adding an event
 
