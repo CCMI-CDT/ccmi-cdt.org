@@ -6,10 +6,10 @@ homepage: https://sap.page
 orcid: 0009-0008-7189-3906
 github: sap6
 info:
-  - "Hi! I'm a UCL Computer Science PhD student under Prof. Marta
-    Betcke and STFC. I'm currently working on implementing machine
-    learning and parallel-in-time methods to speed up simulations
-    of many-body quantum systems."
+  - "Hi! I'm a PhD student at UCL, supervised by Prof. Marta Betcke in
+    collaboration with STFC. My research combines machine learning and
+    parallel-in-time methods to speed up simulations of many-body
+    quantum systems."
 interests:
   - Scientific computing
   - Machine learning
