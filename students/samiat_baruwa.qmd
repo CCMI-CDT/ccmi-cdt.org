@@ -3,6 +3,7 @@ name: "Sammie"
 surname: "Baruwa"
 image: ../static/people/students/sammie_baruwa.jpg
 github: s-baruwa
+linkedin: www.linkedin.com/in/samiat-b-0a13b81b0
 info:
   - "My project uses AI to formalise the psychological mechanisms behind intrinsic motivation to predict what drives human engagement using video games."
 Research interests:
