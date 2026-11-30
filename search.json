@@ -371,67 +371,67 @@
     "text": "Education\n      Imperial College London | London, UKMSci in Mathematics | Sept 2021 – June 2025"
   },
   {
-    "objectID": "students/jordan_simbananiye.html",
-    "href": "students/jordan_simbananiye.html",
-    "title": "Jordan Simbananiye",
+    "objectID": "students/sebastian_cordoba.html",
+    "href": "students/sebastian_cordoba.html",
+    "title": "Sebastian Cordoba Topete",
     "section": "",
-    "text": "I’ve worked as a software engineer for almost a decade, building distributed systems, Machine Learning Infrastructure, data pipelines, and research tooling. I’m currently a PhD student, working with Matthew Graham and Samuel Livingstone on geometry-aware Monte Carlo methods for statistical inference. I’m a father of two, so outside of research I’m often rolling around and playing with my kids"
+    "text": "PhD student in Department of Mathematics, Imperial College London. Research: Bayesian and simulation-based inference, machine learning, stochastic modelling of cellular systems. Supervised by Prof. Vahid Shahrezaei"
   },
   {
-    "objectID": "students/jordan_simbananiye.html#research_interests",
-    "href": "students/jordan_simbananiye.html#research_interests",
-    "title": "Jordan Simbananiye",
-    "section": "Research Interests",
-    "text": "Research Interests\n      \n        Monte Carlo methods        Stochastic Approximation        Geometric Inference        Dynamical Systems"
-  },
-  {
-    "objectID": "students/jordan_simbananiye.html#personal_interests",
-    "href": "students/jordan_simbananiye.html#personal_interests",
-    "title": "Jordan Simbananiye",
-    "section": "Personal Interests",
-    "text": "Personal Interests\n      \n        Manga + Anime        Football        Basketball"
-  },
-  {
-    "objectID": "students/jordan_simbananiye.html#education",
-    "href": "students/jordan_simbananiye.html#education",
-    "title": "Jordan Simbananiye",
+    "objectID": "students/sebastian_cordoba.html#education",
+    "href": "students/sebastian_cordoba.html#education",
+    "title": "Sebastian Cordoba Topete",
     "section": "Education",
-    "text": "Education\n      University of Southampton | Southampton, UKMPhys Physics | Sept 2013 – July 2017"
+    "text": "Education\n      University of AberdeenBSc (Hons) Mathematics\n      Imperial College LondonMSc Mathematics and Finance"
   },
   {
-    "objectID": "students/kian_makela.html",
-    "href": "students/kian_makela.html",
-    "title": "Kian Makela",
+    "objectID": "students/callum_lau.html",
+    "href": "students/callum_lau.html",
+    "title": "Callum Lau",
     "section": "",
-    "text": "My research focuses on developing generative and data-driven machine learning methods for catalyst discovery, in collaboration with Toyota Motor Europe. In particular, I am interested in probabilistic modelling, generative models and active learning to accelerate the discovery and optimisation of heterogeneous catalysts, reducing reliance on expensive atomistic simulations and experiments."
+    "text": "PhD student in Department of Mathematics, UCL. Currently exploring applications of Rough Path theory in generative modelling."
   },
   {
-    "objectID": "students/kian_makela.html#education",
-    "href": "students/kian_makela.html#education",
-    "title": "Kian Makela",
+    "objectID": "students/callum_lau.html#education",
+    "href": "students/callum_lau.html#education",
+    "title": "Callum Lau",
     "section": "Education",
-    "text": "Education\n      University College London | London, UKMSc Machine Learning | Sept 2025 – Sept 2026\n      Durham University | Durham, UKBSc Mathematics | Sept 2022 – Jun 2025"
+    "text": "Education\n      University College London | London, UKMSc Computational Statistics and Machine Learning | Sept 2019 – Sept 2020\n      Durham University | Durham, UKBSc Mathematics | June 2016 – Sept 2019"
   },
   {
-    "objectID": "students/ash_robson.html",
-    "href": "students/ash_robson.html",
-    "title": "Ash Robson",
+    "objectID": "students/bryce_shirley.html",
+    "href": "students/bryce_shirley.html",
+    "title": "Bryce Shirley",
     "section": "",
-    "text": "I am part of the Nektar++ project. My research concerns the modelling of plasma kinetics using spectral/hp element methods, using Nektar++. My primary supervisor is Prof. Chris Cantwell of Imperial College London.\nI also have an interest in broader research software engineering and high performance computing."
+    "text": "Bryce Shirley’s an aligned PhD student with the CCMI CDT, working as a Research Software Engineer in the Computational Maths Theme at STFC, UKRI.\nBryce’s PhD supervisor is Marta Betcke, and ARC supervisor is Mosè Giordano."
   },
   {
-    "objectID": "students/ash_robson.html#interests",
-    "href": "students/ash_robson.html#interests",
-    "title": "Ash Robson",
+    "objectID": "students/bryce_shirley.html#interests",
+    "href": "students/bryce_shirley.html#interests",
+    "title": "Bryce Shirley",
     "section": "Interests",
-    "text": "Interests\n      \n        Video games        Boardgames, tabletop gaming        Science fiction        Reading        Music        Vintage vehicles"
+    "text": "Interests\n      \n        Inverse Problems        Computational Imaging        HPC        Salsa Dancing        Trail Running        Hiking"
   },
   {
-    "objectID": "students/ash_robson.html#education",
-    "href": "students/ash_robson.html#education",
-    "title": "Ash Robson",
+    "objectID": "students/bryce_shirley.html#education",
+    "href": "students/bryce_shirley.html#education",
+    "title": "Bryce Shirley",
     "section": "Education",
-    "text": "Education\n      Imperial College London | London, UKMEng 4yft Aeronautical Engineering | Oct 2020 – Jul 2026"
+    "text": "Education\n      University of Nottingham | Nottingham, UKMMath Mathematics | Sept 2018 – June 2022"
+  },
+  {
+    "objectID": "student_list.html",
+    "href": "student_list.html",
+    "title": "Current CCMI Students",
+    "section": "",
+    "text": "Ross Ah-Weng\n\n    Ammar Ali\n\n    Saptarshi Bandyopadhyay\n\n    Anastasia Chanbour\n\n    Louis Clare\n\n    Sebastian Cordoba Topete\n\n    Divij Ghose\n\n    Kelan Gray\n\n    Anees Hussain\n\n    Stefanos Ioannou\n\n    Maciej Kaczorek\n\n    Miguel Lara-Rangel\n\n    Callum Lau\n\n    Kian Makela\n\n    Oliver Nash\n\n    Shany Neeman\n\n    Jens Nielsen\n\n    Lewis O'Donnell\n\n    Lucas Pigott\n\n    Skye Purchase\n\n    Ash Robson\n\n    Charlotte Savage\n\n    Bryce Shirley\n\n    Jordan Simbananiye\n\n    Ben Stewart\n\n    Advaith Velavan\n\n\nNo matching items"
+  },
+  {
+    "objectID": "faq.html",
+    "href": "faq.html",
+    "title": "Frequently Asked Questions",
+    "section": "",
+    "text": "NoteWhat is CCMI?\n\n\n\n\n\nCCMI stands for Collaborative Computational Modelling at the Interface. Our vision is to train a future generation of scientists working at the interface of physics driven modelling, data driven modelling and research software engineering. Our trainees will move fluently across these interfaces, understanding their interdependencies to build the next generation of simulations and translate them to impacts in industry and society.\n\n\n\n\n\n\n\n\n\nNoteWhat is a CDT?\n\n\n\n\n\nCDT stands for ‘Centre for Doctoral Training’, where Universities, and their partners, come together to offer combined research and expertise to support and train PhD students. By undertaking your PhD in a CDT, you’ll be part of a prestigious cohort that will study together within a structured programme, providing a supportive and collaborative environment. You’ll join a thriving group and carry out your research alongside people from different backgrounds, with different perspectives.\n\n\n\n\n\n\n\n\n\nNoteHow will a PhD from the CCMI CDT benefit my career?\n\n\n\n\n\nYou will receive cutting edge training on the interface of data sciences, simulation, and research software engineering, opening up careers across research and engineering, the financial sector, tech companies, and anywhere that data and simulations are relevant. Your software skills will make you a highly sought after candidate for any development role and provide an advantage over many other data or simulation oriented PhD level training programmes.\n\n\n\n\n\n\n\n\n\nNoteHow long is the programme?\n\n\n\n\n\nThe programme is available as a 4 year, full time programme.\nThere is an option to study part time. This is available to postgraduate researchers that do not need a student visa to study in the UK. On the application form, there is a question to note whether you are applying for full time or part time study. Part time schedules will be built on a case-by-case basis and would be discussed at the interview stage, if you are shortlisted at the initial application stage\n\n\n\n\n\n\n\n\n\nNoteHow many students will there be in each cohort?\n\n\n\n\n\nThere will be approximately 14 students per cohort, starting in September each year of admission. These studentships will be evenly distributed across UCL and Imperial.\nThere will be a total of approximately 70-80 students, over a 5 year period.\n\n\n\n\n\n\n\n\n\nNoteWhen will the PhD Programme start?\n\n\n\n\n\nThe next cohort in the CCMI CDT will start in September 2027\n\n\n\n\n\n\n\n\n\nNoteAre these PhD opportunities funded? What is the stipend payment?\n\n\n\n\n\nYes, postgraduate researchers at the CCMI CDT will receive a full 4 year studentship (pro-rata for part-time students)\nTo cover living expenses, the UKRI rate (London-weighted) doctoral stipend, plus an additional £2,000 top-up, will be paid to postgraduate researchers each year, in regular instalments. The UKRI stipends tend to increase each year with inflation. The stipend for 2027/2028 will be confirmed in Spring 2027, but is estimated to be £24,522, giving a total estimated stipend of £26,522 including top-up. For more information on UKRI stipends, please visit their website.\nAnnual tuition will be paid and there is funding available to support research training costs such as conference attendance.\nFor additional information on the cost of studying in London, please visit the UCL website.\n\n\n\n\n\n\n\n\n\nNoteDo I need to contact a supervisor before applying?\n\n\n\n\n\nNo, you don’t need to contact a supervisor before applying. Unlike more traditional approaches to applying for a PhD, if you are interested in applying for the CCMI CDT, you are not required or expected to contact anyone about project supervision.\nIf you pass the interview stage, we will hold an open day for you to learn more about the project areas on offer. You will then have a chance to meet with supervisors to discuss projects.\n\n\n\n\n\n\n\n\n\nNoteHow is the programme structured?\n\n\n\n\n\nThe CCMI CDT programme rests on 3 foundations - a 4 year research thesis, collaborative interface working groups and a software journey. For more information about the structure of the programme, please visit our Training Programme pages\n\n\n\n\n\n\n\n\n\nNoteWill I get any industrial experience?\n\n\n\n\n\nNot all projects will automatically include industry experience. Some projects, co-sponsored by external industry partners, will have an expected placement at the partner institution as an integral part of the research. Some projects may also require students to work elsewhere as part of their research. This will be determined individually, as per the corresponding research projects and will form a component of the thesis.\nWhilst internships are not a mandatory component of the CDT, we do encourage and support students who are interested in industry experience. We welcome this discussion as part of your project matching, should you pass the interview stage of the application.\n\n\n\n\n\n\n\n\n\nNoteWhat are the entry requirements to apply?\n\n\n\n\n\nA UK Master’s degree in a relevant discipline with Merit, or a minimum of an upper second-class UK Bachelor’s degree in a relevant discipline, or an overseas qualification of an equivalent standard. Work experience may also be taken into account.\nRelevant disciplines are broadly STEM subjects (Science, Technology, Engineering, Mathematics). Related disciplines at the interface of STEM may be acceptable. During the application stage, we will assess the suitability of your technical background.\nThe English language level for this programme is: Level 1.\n\n\n\n\n\n\n\n\n\nNoteI already have a PhD qualification, can I still apply?\n\n\n\n\n\nYes, you can apply for the CCMI CDT if you already have obtained a PhD.\n\n\n\n\n\n\n\n\n\nNoteWhat funding rules do I need to be aware of?\n\n\n\n\n\nThere are residence requirements for postgraduate research funding from Engineering and Physical Sciences Research Council (EPSRC). UKRI-funded studentships are open to UK (home) and international students. To be considered a ‘home’ student, you must meet one of the following criteria set out by UKRI:\n\nbe a UK national\nhave settled status\nhave pre-settled status\nhave indefinite leave to remain or enter.\n\nAdditionally, you will need to meet specified residency requirements. The decision about fee status will be taken by the host university before a formal offer is made. If a candidate does not meet any of the above criteria, they will be classified as an international student. International applicants are eligible for tuition fees at the UK rate and a stipend at the UKRI rate. Some scholarships to cover the difference to full overseas tuition rates may be available and are given out on a competitive basis. However, there are restrictions on the number of overseas applicants funded through the CDT.\nWe encourage applications from international candidates, but please be aware that there is typically strong competition within universities for this limited funding.\nNormally, to be eligible for a full award from the EPSRC, a student must a) have no restrictions on how long they can stay in the UK and b) have been ordinarily resident in the UK for at least 3 years prior to the start of the studentship. For more details visit the UKRI website.\n\n\n\n\n\n\n\n\n\nNoteHow do I apply?\n\n\n\n\n\nThe application procedure consists of 4 stages: The Online Application, Interview, Project Matching, and pro-forma application for document and fee status check. To start the application please see the information provided here.\n\n\n\n\n\n\n\n\n\nNoteDo I need to submit a research proposal or choose supervisor when I apply?\n\n\n\n\n\nYou do not need to submit a proposal when you apply. We recruit for fit to CDT in the first instance. If you pass the interview stage of the application process, you will have the opportunity to learn more about our projects and supervisors and will meet potential supervisors one on one during our supervisor matching process.\n\n\n\n\n\n\n\n\n\nNoteI haven’t yet graduated from my current university course, can I still apply?\n\n\n\n\n\nYes. At the initial application stage we will ask you about qualifications you have already achieved, your current studies and predicted grades. If successful at interview and project matching, you would be made an offer which is conditional upon the outcome of your current studies.\n\n\n\n\n\n\n\n\n\nNoteDo I need to upload references when I apply?\n\n\n\n\n\nWe do not ask for references at the initial application stage. If you reach the offer stage, you will then be asked to supply references. References will be submitted after project matching, directly to UCL or Imperial, with your pro-forma application.\n\n\n\n\n\n\n\n\n\nNoteWhen will the interviews take place?\n\n\n\n\n\nFor all relevant application deadlines please see the information under How to apply.\n\n\n\n\n\n\n\n\n\nNoteWhen will I know if my application has been successful?\n\n\n\n\n\nShould you be invited to interview, we would aim to inform you of the outcome of the interview within a week."
   },
   {
     "objectID": "interview.html",
@@ -490,53 +490,67 @@
     "text": "A word of encouragement\nAll of us have gone through important interviews and all of us have been nervous and we are still getting nervous ourselves when interviewed for e.g. important grant applications or promotions. All of this is normal and does not work against you. So if you feel overwhelmed in the interview just stop for a moment and take a breather. We all understand this and it is perfectly fine. Should you feel too nervous in the interview we will try to give you break and continue later in the day if possible. Create an environment that helps you relax and always remember, the interview is there to get to know you. You have already managed the hurdle of shortlisting. You have a lot to offer and you can be proud of it."
   },
   {
-    "objectID": "faq.html",
-    "href": "faq.html",
-    "title": "Frequently Asked Questions",
+    "objectID": "students/ash_robson.html",
+    "href": "students/ash_robson.html",
+    "title": "Ash Robson",
     "section": "",
-    "text": "NoteWhat is CCMI?\n\n\n\n\n\nCCMI stands for Collaborative Computational Modelling at the Interface. Our vision is to train a future generation of scientists working at the interface of physics driven modelling, data driven modelling and research software engineering. Our trainees will move fluently across these interfaces, understanding their interdependencies to build the next generation of simulations and translate them to impacts in industry and society.\n\n\n\n\n\n\n\n\n\nNoteWhat is a CDT?\n\n\n\n\n\nCDT stands for ‘Centre for Doctoral Training’, where Universities, and their partners, come together to offer combined research and expertise to support and train PhD students. By undertaking your PhD in a CDT, you’ll be part of a prestigious cohort that will study together within a structured programme, providing a supportive and collaborative environment. You’ll join a thriving group and carry out your research alongside people from different backgrounds, with different perspectives.\n\n\n\n\n\n\n\n\n\nNoteHow will a PhD from the CCMI CDT benefit my career?\n\n\n\n\n\nYou will receive cutting edge training on the interface of data sciences, simulation, and research software engineering, opening up careers across research and engineering, the financial sector, tech companies, and anywhere that data and simulations are relevant. Your software skills will make you a highly sought after candidate for any development role and provide an advantage over many other data or simulation oriented PhD level training programmes.\n\n\n\n\n\n\n\n\n\nNoteHow long is the programme?\n\n\n\n\n\nThe programme is available as a 4 year, full time programme.\nThere is an option to study part time. This is available to postgraduate researchers that do not need a student visa to study in the UK. On the application form, there is a question to note whether you are applying for full time or part time study. Part time schedules will be built on a case-by-case basis and would be discussed at the interview stage, if you are shortlisted at the initial application stage\n\n\n\n\n\n\n\n\n\nNoteHow many students will there be in each cohort?\n\n\n\n\n\nThere will be approximately 14 students per cohort, starting in September each year of admission. These studentships will be evenly distributed across UCL and Imperial.\nThere will be a total of approximately 70-80 students, over a 5 year period.\n\n\n\n\n\n\n\n\n\nNoteWhen will the PhD Programme start?\n\n\n\n\n\nThe next cohort in the CCMI CDT will start in September 2027\n\n\n\n\n\n\n\n\n\nNoteAre these PhD opportunities funded? What is the stipend payment?\n\n\n\n\n\nYes, postgraduate researchers at the CCMI CDT will receive a full 4 year studentship (pro-rata for part-time students)\nTo cover living expenses, the UKRI rate (London-weighted) doctoral stipend, plus an additional £2,000 top-up, will be paid to postgraduate researchers each year, in regular instalments. The UKRI stipends tend to increase each year with inflation. The stipend for 2027/2028 will be confirmed in Spring 2027, but is estimated to be £24,522, giving a total estimated stipend of £26,522 including top-up. For more information on UKRI stipends, please visit their website.\nAnnual tuition will be paid and there is funding available to support research training costs such as conference attendance.\nFor additional information on the cost of studying in London, please visit the UCL website.\n\n\n\n\n\n\n\n\n\nNoteDo I need to contact a supervisor before applying?\n\n\n\n\n\nNo, you don’t need to contact a supervisor before applying. Unlike more traditional approaches to applying for a PhD, if you are interested in applying for the CCMI CDT, you are not required or expected to contact anyone about project supervision.\nIf you pass the interview stage, we will hold an open day for you to learn more about the project areas on offer. You will then have a chance to meet with supervisors to discuss projects.\n\n\n\n\n\n\n\n\n\nNoteHow is the programme structured?\n\n\n\n\n\nThe CCMI CDT programme rests on 3 foundations - a 4 year research thesis, collaborative interface working groups and a software journey. For more information about the structure of the programme, please visit our Training Programme pages\n\n\n\n\n\n\n\n\n\nNoteWill I get any industrial experience?\n\n\n\n\n\nNot all projects will automatically include industry experience. Some projects, co-sponsored by external industry partners, will have an expected placement at the partner institution as an integral part of the research. Some projects may also require students to work elsewhere as part of their research. This will be determined individually, as per the corresponding research projects and will form a component of the thesis.\nWhilst internships are not a mandatory component of the CDT, we do encourage and support students who are interested in industry experience. We welcome this discussion as part of your project matching, should you pass the interview stage of the application.\n\n\n\n\n\n\n\n\n\nNoteWhat are the entry requirements to apply?\n\n\n\n\n\nA UK Master’s degree in a relevant discipline with Merit, or a minimum of an upper second-class UK Bachelor’s degree in a relevant discipline, or an overseas qualification of an equivalent standard. Work experience may also be taken into account.\nRelevant disciplines are broadly STEM subjects (Science, Technology, Engineering, Mathematics). Related disciplines at the interface of STEM may be acceptable. During the application stage, we will assess the suitability of your technical background.\nThe English language level for this programme is: Level 1.\n\n\n\n\n\n\n\n\n\nNoteI already have a PhD qualification, can I still apply?\n\n\n\n\n\nYes, you can apply for the CCMI CDT if you already have obtained a PhD.\n\n\n\n\n\n\n\n\n\nNoteWhat funding rules do I need to be aware of?\n\n\n\n\n\nThere are residence requirements for postgraduate research funding from Engineering and Physical Sciences Research Council (EPSRC). UKRI-funded studentships are open to UK (home) and international students. To be considered a ‘home’ student, you must meet one of the following criteria set out by UKRI:\n\nbe a UK national\nhave settled status\nhave pre-settled status\nhave indefinite leave to remain or enter.\n\nAdditionally, you will need to meet specified residency requirements. The decision about fee status will be taken by the host university before a formal offer is made. If a candidate does not meet any of the above criteria, they will be classified as an international student. International applicants are eligible for tuition fees at the UK rate and a stipend at the UKRI rate. Some scholarships to cover the difference to full overseas tuition rates may be available and are given out on a competitive basis. However, there are restrictions on the number of overseas applicants funded through the CDT.\nWe encourage applications from international candidates, but please be aware that there is typically strong competition within universities for this limited funding.\nNormally, to be eligible for a full award from the EPSRC, a student must a) have no restrictions on how long they can stay in the UK and b) have been ordinarily resident in the UK for at least 3 years prior to the start of the studentship. For more details visit the UKRI website.\n\n\n\n\n\n\n\n\n\nNoteHow do I apply?\n\n\n\n\n\nThe application procedure consists of 4 stages: The Online Application, Interview, Project Matching, and pro-forma application for document and fee status check. To start the application please see the information provided here.\n\n\n\n\n\n\n\n\n\nNoteDo I need to submit a research proposal or choose supervisor when I apply?\n\n\n\n\n\nYou do not need to submit a proposal when you apply. We recruit for fit to CDT in the first instance. If you pass the interview stage of the application process, you will have the opportunity to learn more about our projects and supervisors and will meet potential supervisors one on one during our supervisor matching process.\n\n\n\n\n\n\n\n\n\nNoteI haven’t yet graduated from my current university course, can I still apply?\n\n\n\n\n\nYes. At the initial application stage we will ask you about qualifications you have already achieved, your current studies and predicted grades. If successful at interview and project matching, you would be made an offer which is conditional upon the outcome of your current studies.\n\n\n\n\n\n\n\n\n\nNoteDo I need to upload references when I apply?\n\n\n\n\n\nWe do not ask for references at the initial application stage. If you reach the offer stage, you will then be asked to supply references. References will be submitted after project matching, directly to UCL or Imperial, with your pro-forma application.\n\n\n\n\n\n\n\n\n\nNoteWhen will the interviews take place?\n\n\n\n\n\nFor all relevant application deadlines please see the information under How to apply.\n\n\n\n\n\n\n\n\n\nNoteWhen will I know if my application has been successful?\n\n\n\n\n\nShould you be invited to interview, we would aim to inform you of the outcome of the interview within a week."
+    "text": "I am part of the Nektar++ project. My research concerns the modelling of plasma kinetics using spectral/hp element methods, using Nektar++. My primary supervisor is Prof. Chris Cantwell of Imperial College London.\nI also have an interest in broader research software engineering and high performance computing."
   },
   {
-    "objectID": "student_list.html",
-    "href": "student_list.html",
-    "title": "Current CCMI Students",
-    "section": "",
-    "text": "Ross Ah-Weng\n\n    Ammar Ali\n\n    Saptarshi Bandyopadhyay\n\n    Anastasia Chanbour\n\n    Louis Clare\n\n    Divij Ghose\n\n    Kelan Gray\n\n    Anees Hussain\n\n    Stefanos Ioannou\n\n    Maciej Kaczorek\n\n    Miguel Lara-Rangel\n\n    Callum Lau\n\n    Kian Makela\n\n    Oliver Nash\n\n    Shany Neeman\n\n    Jens Nielsen\n\n    Lewis O'Donnell\n\n    Lucas Pigott\n\n    Skye Purchase\n\n    Ash Robson\n\n    Charlotte Savage\n\n    Bryce Shirley\n\n    Jordan Simbananiye\n\n    Ben Stewart\n\n    Advaith Velavan\n\n\nNo matching items"
-  },
-  {
-    "objectID": "students/bryce_shirley.html",
-    "href": "students/bryce_shirley.html",
-    "title": "Bryce Shirley",
-    "section": "",
-    "text": "Bryce Shirley’s an aligned PhD student with the CCMI CDT, working as a Research Software Engineer in the Computational Maths Theme at STFC, UKRI.\nBryce’s PhD supervisor is Marta Betcke, and ARC supervisor is Mosè Giordano."
-  },
-  {
-    "objectID": "students/bryce_shirley.html#interests",
-    "href": "students/bryce_shirley.html#interests",
-    "title": "Bryce Shirley",
+    "objectID": "students/ash_robson.html#interests",
+    "href": "students/ash_robson.html#interests",
+    "title": "Ash Robson",
     "section": "Interests",
-    "text": "Interests\n      \n        Inverse Problems        Computational Imaging        HPC        Salsa Dancing        Trail Running        Hiking"
+    "text": "Interests\n      \n        Video games        Boardgames, tabletop gaming        Science fiction        Reading        Music        Vintage vehicles"
   },
   {
-    "objectID": "students/bryce_shirley.html#education",
-    "href": "students/bryce_shirley.html#education",
-    "title": "Bryce Shirley",
+    "objectID": "students/ash_robson.html#education",
+    "href": "students/ash_robson.html#education",
+    "title": "Ash Robson",
     "section": "Education",
-    "text": "Education\n      University of Nottingham | Nottingham, UKMMath Mathematics | Sept 2018 – June 2022"
+    "text": "Education\n      Imperial College London | London, UKMEng 4yft Aeronautical Engineering | Oct 2020 – Jul 2026"
   },
   {
-    "objectID": "students/callum_lau.html",
-    "href": "students/callum_lau.html",
-    "title": "Callum Lau",
+    "objectID": "students/kian_makela.html",
+    "href": "students/kian_makela.html",
+    "title": "Kian Makela",
     "section": "",
-    "text": "PhD student in Department of Mathematics, UCL. Currently exploring applications of Rough Path theory in generative modelling."
+    "text": "My research focuses on developing generative and data-driven machine learning methods for catalyst discovery, in collaboration with Toyota Motor Europe. In particular, I am interested in probabilistic modelling, generative models and active learning to accelerate the discovery and optimisation of heterogeneous catalysts, reducing reliance on expensive atomistic simulations and experiments."
   },
   {
-    "objectID": "students/callum_lau.html#education",
-    "href": "students/callum_lau.html#education",
-    "title": "Callum Lau",
+    "objectID": "students/kian_makela.html#education",
+    "href": "students/kian_makela.html#education",
+    "title": "Kian Makela",
     "section": "Education",
-    "text": "Education\n      University College London | London, UKMSc Computational Statistics and Machine Learning | Sept 2019 – Sept 2020\n      Durham University | Durham, UKBSc Mathematics | June 2016 – Sept 2019"
+    "text": "Education\n      University College London | London, UKMSc Machine Learning | Sept 2025 – Sept 2026\n      Durham University | Durham, UKBSc Mathematics | Sept 2022 – Jun 2025"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html",
+    "href": "students/jordan_simbananiye.html",
+    "title": "Jordan Simbananiye",
+    "section": "",
+    "text": "I’ve worked as a software engineer for almost a decade, building distributed systems, Machine Learning Infrastructure, data pipelines, and research tooling. I’m currently a PhD student, working with Matthew Graham and Samuel Livingstone on geometry-aware Monte Carlo methods for statistical inference. I’m a father of two, so outside of research I’m often rolling around and playing with my kids"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html#research_interests",
+    "href": "students/jordan_simbananiye.html#research_interests",
+    "title": "Jordan Simbananiye",
+    "section": "Research Interests",
+    "text": "Research Interests\n      \n        Monte Carlo methods        Stochastic Approximation        Geometric Inference        Dynamical Systems"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html#personal_interests",
+    "href": "students/jordan_simbananiye.html#personal_interests",
+    "title": "Jordan Simbananiye",
+    "section": "Personal Interests",
+    "text": "Personal Interests\n      \n        Manga + Anime        Football        Basketball"
+  },
+  {
+    "objectID": "students/jordan_simbananiye.html#education",
+    "href": "students/jordan_simbananiye.html#education",
+    "title": "Jordan Simbananiye",
+    "section": "Education",
+    "text": "Education\n      University of Southampton | Southampton, UKMPhys Physics | Sept 2013 – July 2017"
   },
   {
     "objectID": "students/jens_nielsen.html",

@@ -87,7 +87,8 @@ ul.task-list li input[type="checkbox"] {
 
     const options = {
       valueNames: ['listing-project','listing-resources','listing-website','listing-format','listing-execute','listing-engines','listing-language','listing-name','listing-surname','listing-image','listing-github','listing-info','listing-interests','listing-education','listing-path','listing-outputHref','listing-author','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-orcid','listing-research_interests','listing-personal_interests','listing-linkedin','listing-Academic Interests','listing-publications','listing-homepage','listing-bluesky',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
-      
+      page: 25,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
       searchColumns: ["listing-project","listing-resources","listing-website","listing-format","listing-execute","listing-engines","listing-language","listing-name","listing-surname","listing-image","listing-github","listing-info","listing-interests","listing-education","listing-path","listing-outputHref","listing-author","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-orcid","listing-research_interests","listing-personal_interests","listing-linkedin","listing-Academic Interests","listing-publications","listing-homepage","listing-bluesky"],
     };
 
@@ -253,6 +254,8 @@ window.Quarto = {
 
     <li><a href="./students/louis_clare.html">Louis Clare</a></li>
 
+    <li><a href="./students/sebastian_cordoba.html">Sebastian Cordoba Topete</a></li>
+
     <li><a href="./students/divij_ghose.html">Divij Ghose</a></li>
 
     <li><a href="./students/kelan_gray.html">Kelan Gray</a></li>
@@ -295,6 +298,9 @@ window.Quarto = {
 
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
+<nav id="student-list-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
 </div></main> <!-- /main -->
 <footer class="column-page page-full mt-5 wave-background d-flex flex-column align-items-center justify-content-end">
 	<div id="contact-us" class="pt-3 d-flex flex-column align-items-center text-center">
