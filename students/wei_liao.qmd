@@ -1,7 +1,6 @@
 ---
 name: "Wei"
 surname: "Liao"
-image: To-be-added
 orcid: 0009-0008-8405-9056
 github: weiliao001211
 info:
