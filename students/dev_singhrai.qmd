@@ -1,0 +1,22 @@
+---
+name: "Dev"
+surname: "Singhrai"
+
+github: DSRai2025
+
+info:
+  - PhD Student at Imperial College London
+  - Research in computational mathematics with a focus on stochastic modelling, statistical/ Bayesian inference and machine learning applied to human mitochondrial ageing. 
+  - Supervised by Professor Nick Jones  
+
+education:
+  - institution: The University of Warwick
+    degree: BSc (hons) Mathematics 
+    enddate: July 2019
+  - institution: Imperial College London
+    degree: MSc Mathematics and Finance
+    enddate: September 2026
+
+---
+
+{{< academic-webpage >}}
