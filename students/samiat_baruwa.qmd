@@ -18,3 +18,5 @@ education:
     startdate: Sept 2024
     enddate: June 2025
 ---
+
+{{< academic-webpage >}}
