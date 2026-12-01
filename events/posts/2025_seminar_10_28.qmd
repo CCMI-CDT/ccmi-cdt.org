@@ -2,7 +2,7 @@
 title: "Seminar on AI and Scientific Computing"
 event_date: "2025-10-28"
 summary: "Prof Petros Koumoutsakos from Harvard University is giving a seminar on AI and Scientific Computing."
-categories: [Seiminar]
+categories: [Seminar]
 ---
 
 **LOCATION:** First Floor, Function Room, 90 High Holborn WC1V 6BH
