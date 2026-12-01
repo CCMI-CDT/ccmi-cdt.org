@@ -1,7 +1,7 @@
 ---
 name: "Jens"
 surname: "Nielsen"
-github: https://github.com/jens-nielsen/
+github: jens-nielsen
 linkedin: jens-nielsen1225
 info:
   - "Jens Nielsen is a PhD student working on inverse problems for PDEs coupled with machine learning methods under the supervision of Prof. Erik Burman."

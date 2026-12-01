@@ -2,7 +2,7 @@
 name: "Marta"
 surname: "Piperno"
 image: ../static/people/students/marta_piperno.jpg
-homepage: martapip/martapip.github.io
+homepage: https://martapip/martapip.github.io
 github: MartaPip
 linkedin: marta-piperno-786067234
 info:

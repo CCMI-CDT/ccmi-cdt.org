@@ -1,7 +1,7 @@
 ---
 name: "Ash"
 surname: "Robson"
-image: ../static/people/students/ash_r.jpg 
+image: ../static/people/students/ash_r.jpg
 github: aaaasssshhhh
 info:
   - "I am part of the Nektar++ project. My research concerns the modelling of plasma kinetics using spectral/hp element methods, using Nektar++. My primary supervisor is Prof. Chris Cantwell of Imperial College London."
