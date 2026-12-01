@@ -20,7 +20,7 @@ Field                | Required? | Description
 `interests`          |           | A list of the student's interests
 `research_interests` |           | A list of the student's research interests
 `personal_interests` |           | A list of the student's personal interests
-`education`          |           | A list of the student's past degrees. Each item in this list can include the fields `instutution` (required), `location`, `degree`, `startdate` and `enddate`
+`education`          |           | A list of the student's past degrees. Each item in this list can include the fields `institution` (required), `location`, `degree`, `startdate` and `enddate`
 `publications`       |           | A list of the student's publications. Each item in this list can include the fields `authors` (required), `title` (required), `year`, `journal`, `volume`, `number`, `doi`, `note`, `pagestart`, `pageend`
 `homepage`           |           | The URL of the student's website
 `orcid`              |           | The student's ORCid number
