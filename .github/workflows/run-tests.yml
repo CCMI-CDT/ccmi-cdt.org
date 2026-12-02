@@ -1,0 +1,26 @@
+name: Tests
+
+on:
+  push:
+    branches: [ all ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  student-list-checks:
+    name: Check student list files
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      
+      - run: |
+          python3 -m pip install pytest
+        name: install pytest
+      - run: |
+          python3 -m pip install pyyaml
+        name: install pyyaml
+      - run: |
+          python3 -m pytest ./test
