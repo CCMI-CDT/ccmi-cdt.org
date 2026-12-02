@@ -1,6 +1,7 @@
 ---
 name: "Ash"
 surname: "Robson"
+cohort: "B"
 image: ../static/people/students/ash_r.jpg
 github: aaaasssshhhh
 info:

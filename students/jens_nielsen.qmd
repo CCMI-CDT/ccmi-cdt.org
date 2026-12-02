@@ -1,6 +1,7 @@
 ---
 name: "Jens"
 surname: "Nielsen"
+cohort: "B"
 github: jens-nielsen
 linkedin: jens-nielsen1225
 info:

@@ -1,6 +1,7 @@
 ---
 name: "Sammie"
 surname: "Baruwa"
+cohort: "B"
 image: ../static/people/students/sammie_baruwa.jpeg
 github: s-baruwa
 linkedin: samiat-b-0a13b81b0

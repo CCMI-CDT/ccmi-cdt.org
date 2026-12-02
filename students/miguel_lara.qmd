@@ -1,6 +1,7 @@
 ---
 name: "Miguel"
 surname: "Lara-Rangel"
+cohort: "A"
 linkedin: jmlr
 github: joskelar
 

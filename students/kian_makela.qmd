@@ -1,6 +1,7 @@
 ---
 name: "Kian"
 surname: "Makela"
+cohort: "B"
 info:
   - "My research focuses on developing generative and data-driven machine learning methods for catalyst discovery, in collaboration with Toyota Motor Europe. In particular, I am interested in probabilistic modelling, generative models and active learning to accelerate the discovery and optimisation of heterogeneous catalysts, reducing reliance on expensive atomistic simulations and experiments."
 education:
