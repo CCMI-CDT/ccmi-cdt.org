@@ -1,0 +1,29 @@
+---
+name: "Willow"
+surname: "Fossil"
+image: ../static/people/students/willow_fossil.jpg 
+github: lily-salix
+linkedin: willow-lilith-fossil
+info:
+  - "First year Applied Mathematics PhD student with the CCMI CDT at Imperial College London specialising in equivariant neural operators under the supervision of Dr Sheehan Olver."
+  - "My interests focus on analysis, reduction, & geometric interpretation of dynamical systems, combining computational techniques with abstract algebraic approaches to understand emergent behaviour and effective dynamics."
+  - "Alongside my research, I work as a freelance answer checker for educational publishers, verifying solutions and proof reading mathematics textbooks."
+Interests:
+  - Mathematics outreach
+  - Choral singing
+  - Jazz music
+
+education:
+  - institution: Imperial College London
+    location: London, UK
+    degree: PhD Applied Mathematics
+    startdate: Sept 2026
+    enddate: Present
+  - institution: University of Edinburgh
+    location: Edinburgh, UK
+    degree: MMath Mathematics
+    startdate: Sept 2022
+    enddate: June 2026
+---
+
+{{< academic-webpage >}}
