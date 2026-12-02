@@ -1,6 +1,7 @@
 ---
 name: "Ross"
 surname: "Ah-Weng"
+cohort: "A"
 image: ../static/people/students/Ross.jpg
 github: raahweng
 info:

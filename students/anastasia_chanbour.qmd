@@ -1,6 +1,7 @@
 ---
 name: "Anastasia"
 surname: "Chanbour"
+cohort: "A"
 image: https://github.com/achanbour.png
 github: achanbour
 info:

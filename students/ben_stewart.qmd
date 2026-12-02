@@ -1,6 +1,7 @@
 ---
 name: "Ben"
 surname: "Stewart"
+cohort: "A"
 image: ../static/people/students/ben_stewart_photo.jpg
 orcid: 0000-0001-7476-9531
 github: benjaminstew
