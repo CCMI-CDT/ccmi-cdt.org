@@ -1,6 +1,7 @@
 ---
 name: "Stefanos"
 surname: "Ioannou"
+cohort: "B"
 image: ../static/people/students/stefanos-ioannou-profile.jpg
 homepage: https://stefanosioannou.github.io/
 orcid: 0000-0002-8315-6793

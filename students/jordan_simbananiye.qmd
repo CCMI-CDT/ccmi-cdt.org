@@ -1,6 +1,7 @@
 ---
 name: "Jordan"
 surname: "Simbananiye"
+cohort: "A"
 image: ../static/people/students/jordan_simbananiye.jpg
 
 github: jsimbadev

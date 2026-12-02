@@ -1,6 +1,7 @@
 ---
 name: "Carl"
 surname: "Somers"
+cohort: "B"
 image: https://csomers3.github.io/backend/me.jpeg
 linkedin: carl-somers
 github: CSomers3

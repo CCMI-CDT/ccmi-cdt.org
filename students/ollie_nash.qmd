@@ -1,6 +1,7 @@
 ---
 name: "Oliver"
 surname: "Nash"
+cohort: "A"
 image: ../static/people/students/OlliePhoto.jpg
 linkedin: oliver-nash1
 homepage: https://ollienash.github.io

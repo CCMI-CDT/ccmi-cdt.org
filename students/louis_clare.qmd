@@ -1,6 +1,7 @@
 ---
 name: "Louis"
 surname: "Clare"
+cohort: "A"
 image: ../static/people/students/LouisPhoto.jpg
 orcid: 0009-0005-5382-1798
 github: LouisRC8
