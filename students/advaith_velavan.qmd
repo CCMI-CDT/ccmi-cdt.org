@@ -1,6 +1,7 @@
 ---
 name: "Advaith"
 surname: "Velavan"
+cohort: "A"
 image: https://github.com/avelavan.png
 github: avelavan
 info:
