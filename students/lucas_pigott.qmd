@@ -1,6 +1,7 @@
 ---
 name: "Lucas"
 surname: "Pigott"
+cohort: "A"
 image: https://github.com/lucas-pigott.png
 github: lucas-pigott
 info:

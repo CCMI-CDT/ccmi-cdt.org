@@ -219,6 +219,14 @@ ul:not(.navbar-nav) > li {
     }
 }
 
+#upcoming-events-wrapper:not(:has(.card)) {
+    /* don't show an empty strip when there are no upcoming events */
+    background: none;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+}
+
 #listing-upcoming-events,
 #listing-blog,
 #listing-current-events {
@@ -445,6 +453,11 @@ ul:not(.navbar-nav) > li {
         color: var(--navy);
         font-weight: 500;
         text-align: center;
+    }
+    .subtitle {
+        font-size: larger;
+        color: royalblue;
+        font-weight: bold;
     }
 }
 .quarto-title-block:has(:first-child:nth-last-child(3)) {

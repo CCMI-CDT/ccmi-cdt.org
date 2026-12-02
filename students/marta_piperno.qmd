@@ -1,6 +1,7 @@
 ---
 name: "Marta"
 surname: "Piperno"
+cohort: "B"
 image: ../static/people/students/marta_piperno.jpg
 homepage: https://martapip/martapip.github.io
 github: MartaPip
