@@ -1,0 +1,24 @@
+---
+name: "Ash"
+surname: "Robson"
+image: ../static/people/students/ash_r.jpg
+github: aaaasssshhhh
+info:
+  - "I am part of the Nektar++ project. My research concerns the modelling of plasma kinetics using spectral/hp element methods, using Nektar++. My primary supervisor is Prof. Chris Cantwell of Imperial College London."
+  - "I also have an interest in broader research software engineering and high performance computing."
+interests:
+  - Video games
+  - Boardgames, tabletop gaming
+  - Science fiction
+  - Reading
+  - Music
+  - Vintage vehicles
+education:
+  - institution: Imperial College London
+    location: London, UK
+    degree: MEng 4yft Aeronautical Engineering 
+    startdate: Oct 2020
+    enddate: Jul 2026
+---
+
+{{< academic-webpage >}}

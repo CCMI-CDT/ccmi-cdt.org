@@ -1,0 +1,24 @@
+---
+name: "Sammie"
+surname: "Baruwa"
+image: ../static/people/students/sammie_baruwa.jpeg
+github: s-baruwa
+linkedin: samiat-b-0a13b81b0
+info:
+  - "My project uses AI to formalise the psychological mechanisms behind intrinsic motivation to predict what drives human engagement using video games."
+interests:
+  - Machine Learning
+  - Cognitive Science
+  - Robotics
+education:
+  - institution:
+    degree: BSc Mathematics and Artificial Intelligence
+    startdate: Sept 2021
+    enddate: June 2024
+  - institution:
+    degree: Msc Artificial Intelligence and Adaptive Systems
+    startdate: Sept 2024
+    enddate: June 2025
+---
+
+{{< academic-webpage >}}

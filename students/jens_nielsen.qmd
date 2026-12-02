@@ -1,0 +1,27 @@
+---
+name: "Jens"
+surname: "Nielsen"
+github: jens-nielsen
+linkedin: jens-nielsen1225
+info:
+  - "Jens Nielsen is a PhD student working on inverse problems for PDEs coupled with machine learning methods under the supervision of Prof. Erik Burman."
+Academic Interests:
+  - Neural Operators
+  - PDE-constrained optimisation
+  - Finite-Element Methods
+
+education:
+  - institution: Swiss Federal Institute of Technology Zurich
+    location: Zürich, Switzerland
+    degree: MSc in Computational Science and Engineering
+    startdate: Oct 2024
+    enddate: Sept 2026
+
+  - institution: Swiss Federal Institute of Technology Zurich
+    location: Zürich, Switzerland
+    degree: BSc in Computational Science and Engineering
+    startdate: Oct 2020
+    enddate: Mar 2024
+---
+
+{{< academic-webpage >}}

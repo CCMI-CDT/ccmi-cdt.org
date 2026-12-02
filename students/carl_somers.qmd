@@ -1,0 +1,23 @@
+---
+name: "Carl"
+surname: "Somers"
+image: https://csomers3.github.io/backend/me.jpeg
+linkedin: carl-somers
+github: CSomers3
+
+info:
+  - "PhD student at UCL working on novel surrogate models for complex multi-physics problems. This work is in collaboration with Serge Guillas and the [UK Atomic Energy Authority](https://www.gov.uk/government/organisations/uk-atomic-energy-authority). Particularly interested in probabilistic machine learning, and using it to solve problems in weather and energy."
+
+education:
+  - institution: University College London
+    location: London, UK
+    degree: MSc Statistics
+
+  - institution: University College Dublin
+    location: Dublin, Ireland
+    degree: BSc Economics 
+
+
+---
+
+{{< academic-webpage >}}

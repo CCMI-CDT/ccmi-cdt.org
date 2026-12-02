@@ -1,0 +1,21 @@
+---
+name: "Sebastian"
+surname: "Cordoba Topete"
+github: tessella
+
+info:
+  - "PhD student in Department of Mathematics, Imperial College London.
+  Research: Bayesian and simulation-based inference, machine learning, stochastic
+  modelling of cellular systems. Supervised by Prof. Vahid Shahrezaei" 
+
+education:
+  - institution: University of Aberdeen
+    degree: BSc (Hons) Mathematics
+    enddate: June 2023
+  - institution: Imperial College London
+    degree: MSc Mathematics and Finance
+    enddate: September 2026
+
+---
+
+{{< academic-webpage >}}
