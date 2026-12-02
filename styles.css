@@ -220,7 +220,7 @@ ul:not(.navbar-nav) > li {
 }
 
 #upcoming-events-wrapper:not(:has(.card)) {
-    /* don't show an empty strip when there are no upcoming events; the margin stays, to keep the button clear of the gallery captions */
+    /* don't show an empty strip when there are no upcoming events */
     background: none;
     box-shadow: none;
     border: none;
