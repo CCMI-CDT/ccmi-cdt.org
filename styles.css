@@ -83,7 +83,7 @@ nav {
 }
 
 a {
-    /* links */
+    /* links */title on window resize
     color: var(--terracotta-deep);
     text-underline-offset: 3px;
     &:hover {
@@ -111,18 +111,23 @@ ul:not(.navbar-nav) > li {
     justify-self: center;
     justify-content: center;
 
+    &:has(.main-title) {
+        /* title spans the page */
+        grid-column: 1 / -1;
+    }
+
     .main-title {
         font-size: 2.2rem;
         font-weight: var(--font-heading-weight);
         color: var(--navy);
-        padding-inline: 2%;
+        padding-inline: 1.2rem;
         width: max-content;
         max-width: 90vw;
 
         .title__part-1 {
             font-size: 90%;
             transform: translateX(-12%);
-            @media only screen and (max-width: 1200px) {
+            @media only screen and (max-width: 1300px) {
                 transform: unset;
             }
         }
