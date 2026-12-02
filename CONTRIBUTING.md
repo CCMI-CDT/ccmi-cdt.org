@@ -16,7 +16,7 @@ Field                | Required? | Description
 `name`               | yes       | The student's first name
 `surname`            | yes       | The student's surname
 `image`              |           | A URL (either starting `../static/people/students` for an image in the repository or `https://` for an image hosted elsewhere
-`info`               | yes       | A description of the student's interestes, with each paragraph as a separate list item
+`info`               | yes       | A description of the student's interests, with each paragraph as a separate list item
 `interests`          |           | A list of the student's interests
 `research_interests` |           | A list of the student's research interests
 `personal_interests` |           | A list of the student's personal interests
