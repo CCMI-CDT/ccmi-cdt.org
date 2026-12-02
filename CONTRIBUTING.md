@@ -27,6 +27,7 @@ Field                | Required? | Description
 `github`             |           | The student's GitHub username
 `linkedin`           |           | The student's LinkedIn ID
 `bluesky`            |           | The student's Bluesky handle
+`cohort`             | yes       | The letter corresponding to the student's cohort: A, B, C, etc.
 
 ## Adding a blog post
 [Blog posts](https://ccmi-cdt.org/blog/blog_list.html) can be added by creating a new .qmd file in
