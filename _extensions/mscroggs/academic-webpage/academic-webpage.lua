@@ -32,6 +32,9 @@ return {
 
     content = content .. "      <div class=\"quarto-title\">\n"
     content = content .. "        <h1 class=\"title\">" .. pandoc.utils.stringify(meta["name"]) .. " " .. pandoc.utils.stringify(meta["surname"]) .. "</h1>\n"
+    if not isEmpty(meta["cohort"]) then
+        content = content .. "      <div class=\"subtitle\">" .. " Cohort: " .. pandoc.utils.stringify(meta["cohort"]) .. "</div> \n"
+    end
     content = content .. "      </div>\n"
     content = content .. "    </header>\n"
     content = content .. "    <div class=\"about-links\">\n"
