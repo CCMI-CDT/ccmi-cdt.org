@@ -23,4 +23,4 @@ jobs:
           python3 -m pip install pyyaml
         name: install pyyaml
       - run: |
-          python3 -m pytest ./test
+          python3 -m pytest ./tests
