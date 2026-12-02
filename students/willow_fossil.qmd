@@ -8,11 +8,10 @@ info:
   - "First year Applied Mathematics PhD student with the CCMI CDT at Imperial College London specialising in equivariant neural operators under the supervision of Dr Sheehan Olver."
   - "My interests focus on analysis, reduction, & geometric interpretation of dynamical systems, combining computational techniques with abstract algebraic approaches to understand emergent behaviour and effective dynamics."
   - "Alongside my research, I work as a freelance answer checker for educational publishers, verifying solutions and proof reading mathematics textbooks."
-Interests:
+interests:
   - Mathematics outreach
   - Choral singing
   - Jazz music
-
 education:
   - institution: Imperial College London
     location: London, UK
