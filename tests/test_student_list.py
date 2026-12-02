@@ -31,3 +31,15 @@ def test_name(s):
     data = yaml.safe_load(content)
     assert "name" in data
     assert "surname" in data
+
+@pytest.mark.parametrize("s", [s for s in os.listdir(student_path) if
+                               s.endswith(".qmd")])
+
+def test_info(s):
+    '''
+    Test that there is an info section present.
+    '''
+    with open(os.path.join(student_path, s)) as f:
+        content = f.read().split("---")[1]
+    data = yaml.safe_load(content)
+    assert "info" in data
