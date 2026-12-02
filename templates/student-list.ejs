@@ -1,7 +1,38 @@
 ```{=html}
-<ul>
-<% for (const item of items) { %>
-    <li><a href="students/<%- item.filename %>"><%- item.name %> <%- item.surname %></a></li>
-<% } %>
+<%
+const cohorts = [...new Set(items.map(item => item.cohort).filter(Boolean))].sort();
+%>
+<ul class="nav nav-tabs" role="tablist">
+<% cohorts.forEach((cohort, idx) => { %>
+  <li class="nav-item" role="presentation">
+    <button
+      class="nav-link <%= idx === 0 ? 'active' : '' %>"
+      id="cohort-<%- cohort %>-tab"
+      data-bs-toggle="tab"
+      data-bs-target="#cohort-<%- cohort %>"
+      type="button"
+      role="tab"
+      aria-controls="cohort-<%- cohort %>"
+      aria-selected="<%= idx === 0 ? 'true' : 'false' %>">
+      Cohort <%- cohort %>
+    </button>
+  </li>
+<% }); %>
 </ul>
+
+<div class="tab-content pt-3">
+<% cohorts.forEach((cohort, idx) => { %>
+  <div
+    class="tab-pane fade <%= idx === 0 ? 'show active' : '' %>"
+    id="cohort-<%- cohort %>"
+    role="tabpanel"
+    aria-labelledby="cohort-<%- cohort %>-tab">
+    <ul>
+    <% for (const item of items.filter(i => i.cohort === cohort)) { %>
+      <li><a href="students/<%- item.filename %>"><%- item.name %> <%- item.surname %></a></li>
+    <% } %>
+    </ul>
+  </div>
+<% }); %>
+</div>
 ```
