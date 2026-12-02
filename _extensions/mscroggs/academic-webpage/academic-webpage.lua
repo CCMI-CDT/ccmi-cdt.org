@@ -157,7 +157,7 @@ return {
             content = content .. "<br />"
             if not isEmpty(e["degree"]) then
                 content = content .. pandoc.utils.stringify(e["degree"])
-                if not isEmpty(e["location"]) then
+                if not isEmpty(e["startdate"]) then
                     content = content .. " | "
                 end
             end

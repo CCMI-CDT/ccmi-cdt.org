@@ -1,6 +1,7 @@
 ---
 name: "Saptarshi"
 surname: "Bandyopadhyay"
+cohort: "B"
 image: ../static/people/students/sap.jpg
 homepage: https://sap.page
 orcid: 0009-0008-7189-3906

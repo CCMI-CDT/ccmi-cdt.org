@@ -676,3 +676,8 @@ nav a:focus-visible,
 a {
     font-weight: inherit;
 }
+
+.navbar ul.dropdown-menu {
+    padding-top:0.5rem;
+    padding-bottom:0.5rem;
+}
