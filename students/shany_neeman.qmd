@@ -1,6 +1,7 @@
 ---
 name: "Shany"
 surname: "Neeman"
+cohort: "A"
 image: ../static/people/students/shany_neeman.jpg
 github: shanyn8
 info:

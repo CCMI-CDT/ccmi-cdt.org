@@ -1,6 +1,7 @@
 ---
 name: "Callum"
 surname: "Lau"
+cohort: "A"
 github: callum-kl
 info:
   - "PhD student in Department of Mathematics, UCL. Currently exploring applications of Rough Path theory in generative modelling."

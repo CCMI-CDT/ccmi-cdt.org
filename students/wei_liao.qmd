@@ -1,6 +1,7 @@
 ---
 name: "Wei"
 surname: "Liao"
+cohort: "B"
 orcid: 0009-0008-8405-9056
 github: weiliao001211
 info:

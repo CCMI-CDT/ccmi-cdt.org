@@ -1,6 +1,7 @@
 ---
 name: "Ammar"
 surname: "Ali"
+cohort: "A"
 image: https://github.com/aliammar0161.png
 orcid: 0009-0003-4117-5173 
 github: aliammar0161
