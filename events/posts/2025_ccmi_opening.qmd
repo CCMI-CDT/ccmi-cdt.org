@@ -1,9 +1,7 @@
 ---
 title: "CCMI Grand Opening"
-event_date: "10/01/2025"
-date: "10/01/2025"
+event_date: "2025-10-01"
 summary: "We are celebraing the opening of the CCMI CDT."
-categories: [News]
 ---
 
 On Wednesday 1 October we will celebrate the Grand Opening

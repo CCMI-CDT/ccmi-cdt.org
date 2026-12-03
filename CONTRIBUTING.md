@@ -41,7 +41,7 @@ Field        | Required? | Description
 ------------ | --------- | -----------
 `title`      | yes       | The title of the blog post
 `author`     | yes       | The author of the blog post
-`date`       | yes       | The date of the blog post in either `YYYY-MM-DD` or `MM/DD/YYYY` format
+`date`       | yes       | The date of the blog post in either `YYYY-MM-DD` format
 `summary`    | yes       | A brief blurb that will be displayed on the [blog main page](https://ccmi-cdt.org/blog/blog_list.html)
 `categories` |           | A list of categories that the blog post falls into
 
@@ -57,7 +57,7 @@ The YAML section of the page can include the following fields:
 Field        | Required? | Description
 ------------ | --------- | -----------
 `title`      | yes       | The title of the event
-`event_date` | yes       | The date of the event in either `YYYY-MM-DD` or `MM/DD/YYYY` format
+`event_date` | yes       | The date of the event in either `YYYY-MM-DD` format
 `date`       |           | Date on which the event was posted
 `summary`    | yes       | A brief blurb that will be displayed on the [event list](https://ccmi-cdt.org/events/event_list.html)
 `categories` |           | A list of categories that the event falls into

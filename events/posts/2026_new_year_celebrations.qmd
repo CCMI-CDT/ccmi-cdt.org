@@ -1,9 +1,8 @@
 ---
 title: "CCMI New year celebrations"
-event_date: "10/06/2026"
-date: "09/28/2026"
+event_date: "2026-10-06"
 summary: "We are celebrating the beginning of the new year. Guest speaker will be Prof Anna-Karin Tornberg from KTH Stockholm."
-categories: [News]
+categories: [Seminar]
 ---
 
 Everybody is invited to celebrate the beginning of the new year together with our new students and our guest speaker Prof Anna-Karin Tornberg.
