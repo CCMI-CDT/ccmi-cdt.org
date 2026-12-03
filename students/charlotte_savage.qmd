@@ -1,6 +1,7 @@
 ---
 name: "Charlotte"
 surname: "Savage"
+cohort: "A"
 image: ../static/people/students/charlotte_pic.jpg
 
 github: charlotteesavage

@@ -1,6 +1,7 @@
 ---
 name: "Lewis"
 surname: "O'Donnell"
+cohort: "A"
 image: ../static/people/students/lewis_odonnell.jpg
 github: lewisodonnell
 linkedin: lewis-o-donnell-b63098155

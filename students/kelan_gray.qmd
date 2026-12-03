@@ -1,6 +1,7 @@
 ---
 name: "Kelan"
 surname: "Gray"
+cohort: "A"
 image: ../static/people/students/kelan_gray.jpeg
 github: kelangray
 homepage: https://kelangray.github.io/

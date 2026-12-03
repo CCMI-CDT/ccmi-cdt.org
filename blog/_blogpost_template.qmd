@@ -1,7 +1,7 @@
 ---
 title: "title of the post"
 author: "your name"
-date: "date in dd/mm/yyyy"
+date: "date in yyyy-mm-dd or mm/dd/yyyy"
 summary: "this is the blurb to be previewed on the site before they click on the full post"
 categories: [Application,test]
 

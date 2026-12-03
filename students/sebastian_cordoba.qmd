@@ -1,6 +1,7 @@
 ---
 name: "Sebastian"
 surname: "Cordoba Topete"
+cohort: "B"
 github: tessella
 
 info:
