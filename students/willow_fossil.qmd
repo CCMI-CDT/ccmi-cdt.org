@@ -1,6 +1,7 @@
 ---
 name: "Willow"
 surname: "Fossil"
+cohort: "B"
 image: ../static/people/students/willow_fossil.jpg 
 github: lily-salix
 linkedin: willow-lilith-fossil
