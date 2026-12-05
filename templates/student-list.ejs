@@ -1,7 +1,13 @@
 ```{=html}
-<ul>
-<% for (const item of items) { %>
-    <li><a href="students/<%- item.filename %>"><%- item.name %> <%- item.surname %></a></li>
+<% const cohorts = [...new Set(items.map(item => item.cohort))].sort(); %>
+<% for (const cohort of cohorts) { %>
+<section class="student-cohort" id="cohort-<%- cohort.toLowerCase() %>">
+    <h2 class="mt-4">Cohort <%- cohort %></h2>
+    <ul>
+    <% for (const item of items.filter(item => item.cohort === cohort)) { %>
+        <li><a href="students/<%- item.filename %>"><%- item.name %> <%- item.surname %></a></li>
+    <% } %>
+    </ul>
+</section>
 <% } %>
-</ul>
 ```
