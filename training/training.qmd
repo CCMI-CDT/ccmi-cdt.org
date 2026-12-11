@@ -2,7 +2,11 @@
 title: "The CCMI Training Programme"
 ---
 
+<center>
 ![](/static/students_ucl_east.jpg){fig-alt="Students at UCL East Campus"}
+</center>
+
+<br />
 
 The CCMI graduate training programme rests on three foundations.
 
