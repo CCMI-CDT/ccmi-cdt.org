@@ -48,7 +48,7 @@ website:
           - text: Our Leadership Team
             file: team.qmd
           - text: Contact us
-            href: /#contact-us
+            href: contact-us.qmd
 
 format:
   html:
