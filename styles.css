@@ -33,20 +33,6 @@ body {
     width: 100%;
 }
 
-body::before {
-    /* soft warm glow behind the whole page; fixed so it doesn't scroll with content */
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background:
-        radial-gradient(ellipse 55% 45% at 8% 5%, rgba(246, 201, 168, 0.55), transparent 70%),
-        radial-gradient(ellipse 45% 40% at 95% 30%, rgba(75, 187, 189, 0.18), transparent 70%),
-        radial-gradient(ellipse 60% 45% at 30% 100%, rgba(239, 230, 216, 0.9), transparent 70%),
-        radial-gradient(ellipse 40% 35% at 85% 90%, rgba(232, 160, 122, 0.22), transparent 70%);
-}
-
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
 h1.title,
@@ -206,9 +192,7 @@ ul:not(.navbar-nav) > li {
     width: 100%;
     margin-top: 5rem;
 
-    background: var(--white);
     border: none;
-    border-top: 4px solid var(--teal);
     padding: 1.8rem;
     border-radius: 16px;
 
