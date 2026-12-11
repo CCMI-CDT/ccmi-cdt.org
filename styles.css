@@ -694,3 +694,175 @@ a {
     padding-top:0.5rem;
     padding-bottom:0.5rem;
 }
+
+/* Student directory cohort tabs and card grid */
+.cohort-directory {
+    margin-top: 1.25rem;
+}
+
+.cohort-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    border-bottom: 2px solid var(--sand);
+    padding-bottom: 0.9rem;
+}
+
+.cohort-tabs .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--navy);
+    background-color: var(--sand);
+    border: 1px solid rgba(18, 64, 111, 0.12);
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cohort-tabs .nav-link:hover {
+    color: var(--navy-deep) !important;
+    background-color: #e6dac6;
+    transform: translateY(-1px);
+}
+
+.cohort-tabs .nav-link.active {
+    color: var(--cream) !important;
+    background-color: var(--navy);
+    border-color: var(--navy);
+    text-decoration: none;
+    box-shadow: var(--warm-shadow);
+}
+
+.cohort-tabs .nav-link:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 2px;
+}
+
+.cohort-tabs .cohort-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.55rem;
+    height: 1.55rem;
+    padding: 0 0.45rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    background-color: rgba(18, 64, 111, 0.12);
+    color: var(--navy);
+}
+
+.cohort-tabs .nav-link.active .cohort-count {
+    background-color: rgba(251, 247, 240, 0.2);
+    color: var(--cream);
+}
+
+.student-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.student-card {
+    display: flex;
+    align-items: center;
+    gap: 0.95rem;
+    padding: 0.95rem 1.1rem;
+    background-color: var(--surface);
+    border: 1px solid rgba(18, 64, 111, 0.08);
+    border-radius: 14px;
+    box-shadow: var(--warm-shadow);
+    text-decoration: none;
+    color: var(--ink);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-3px);
+    background-color: var(--sand);
+    border-color: var(--teal-deep);
+    box-shadow: var(--warm-shadow-hover);
+    color: var(--navy-deep);
+}
+
+.student-card:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 2px;
+}
+
+.student-avatar {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--sand);
+    background-color: var(--navy);
+}
+
+.student-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.student-initials {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
+    color: var(--cream);
+    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+}
+
+.student-meta {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.student-name {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--navy);
+    line-height: 1.25;
+}
+
+.student-link-hint {
+    font-size: 0.85rem;
+    color: var(--terracotta-deep);
+    margin-top: 0.15rem;
+    opacity: 0.85;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.student-card:hover .student-link-hint {
+    opacity: 1;
+    transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cohort-tabs .nav-link,
+    .student-card,
+    .student-link-hint {
+        transition: none;
+    }
+    .cohort-tabs .nav-link:hover,
+    .student-card:hover,
+    .student-card:hover .student-link-hint {
+        transform: none;
+    }
+}
