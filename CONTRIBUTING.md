@@ -15,8 +15,9 @@ Field                | Required? | Description
 -------------------- | --------- | -----------
 `name`               | yes       | The student's first name
 `surname`            | yes       | The student's surname
-`image`              |           | A URL (either starting `../static/people/students` for an image in the repository or `https://` for an image hosted elsewhere
+`cohort`             | yes       | The letter corresponding to the student's cohort: A, B, C, etc.
 `info`               | yes       | A description of the student's interests, with each paragraph as a separate list item
+`image`              |           | A URL (either starting `../static/people/students` for an image in the repository or `https://` for an image hosted elsewhere
 `interests`          |           | A list of the student's interests
 `research_interests` |           | A list of the student's research interests
 `personal_interests` |           | A list of the student's personal interests
@@ -27,7 +28,7 @@ Field                | Required? | Description
 `github`             |           | The student's GitHub username
 `linkedin`           |           | The student's LinkedIn ID
 `bluesky`            |           | The student's Bluesky handle
-`cohort`             | yes       | The letter corresponding to the student's cohort: A, B, C, etc.
+`scholar`            |           | The student's Google Scholar id
 
 ## Adding a blog post
 [Blog posts](https://ccmi-cdt.org/blog/blog_list.html) can be added by creating a new .qmd file in
@@ -58,6 +59,6 @@ Field        | Required? | Description
 ------------ | --------- | -----------
 `title`      | yes       | The title of the event
 `event_date` | yes       | The date of the event in either `YYYY-MM-DD` format
-`date`       |           | Date on which the event was posted
 `summary`    | yes       | A brief blurb that will be displayed on the [event list](https://ccmi-cdt.org/events/event_list.html)
+`date`       |           | Date on which the event was posted
 `categories` |           | A list of categories that the event falls into
