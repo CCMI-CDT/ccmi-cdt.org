@@ -1,9 +1,8 @@
 ---
 title: "CCMI Open Day"
-event_date: "11/24/2025"
-date: "11/24/2025"
+event_date: "2025-11-24"
 summary: "We are organising an open day to get to know the CDT, our research and how the application process works."
-categories: [News]
+categories: ["Open day"]
 ---
 
 On 24 November, there will be a CCMI CDT open day, taking place from 3:30pm to 5:30pm GMT in the Ground Floor Collaboration Space at UCL Bidborough House,

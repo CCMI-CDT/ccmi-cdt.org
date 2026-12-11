@@ -1,9 +1,8 @@
 ---
 title: "Seminar on transformers"
-event_date: "02/10/2026"
-date: "02/10/2026"
+event_date: "2026-02-10"
 summary: "Prof Peyré discusses new results on transformer neural networks."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** Function space, UCL AI Centre, 90 High Holborn, London WC1V 6BH

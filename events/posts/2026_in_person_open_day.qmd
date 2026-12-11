@@ -1,9 +1,8 @@
 ---
 title: "CCMI Open Day"
-event_date: "11/5/2026"
-date: "10/09/2026"
+event_date: "2026-11-05"
 summary: "We are organising an open day to get to know the CDT, our research and how the application process works."
-categories: [News]
+categories: ["Open day"]
 ---
 
 Join us on 5 November at Bidborough House, UCL for a chance to meet our leadership team, PhD supervisors, and our current students.
