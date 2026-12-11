@@ -6,6 +6,7 @@ image: ../static/people/students/stefanos-ioannou-profile.jpg
 homepage: https://stefanosioannou.github.io/
 orcid: 0000-0002-8315-6793
 github: stefanosIoannou
+scholar: hru-3fcAAAAJ&hl=en&authuser=1
 info:
   - "PhD student in Department of Statistics, UCL, exploring probabilistic machine learning."
 
