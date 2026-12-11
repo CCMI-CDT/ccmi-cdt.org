@@ -7,11 +7,9 @@
     --white: #ffffff;
     --navy: #12406f;
     --navy-deep: #0c2e52;
-    --navy-light: #1b5a8a;
     --terracotta: #c4552b;
     --terracotta-deep: #b84e28;
     --teal: #4bbbbd;
-    --teal-deep: #2e8f91; /* teal that meets 3:1 on cream, for borders */
     --peach: #f6c9a8;
     --ink: #2b2a33;
     --font-heading: "Inter", sans-serif;
@@ -279,49 +277,6 @@ ul:not(.navbar-nav) > li {
     }
 }
 
-#key-facts {
-    background: linear-gradient(160deg, var(--navy) 0%, var(--navy-light) 100%);
-
-    padding-top: 1vh;
-
-    @media only screen and (min-width: 2000px) {
-        max-width: 100%;
-    }
-
-    .key-facts__heading {
-        color: var(--cream);
-        border-bottom: none;
-        margin-inline-start: 10vw;
-        font-weight: 600;
-    }
-
-    #listing-key-facts__list {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        row-gap: 2rem;
-        /* keep the cards on the navy band, clear of the cream wave below */
-        margin-bottom: 2rem;
-
-        .card {
-            font-size: 110%;
-            max-width: 85%;
-            width: fit-content;
-            color: var(--cream);
-            text-align: center;
-            background: rgba(255, 255, 255, 0.1);
-            border-radius: 16px;
-            border: 1px solid rgba(251, 247, 240, 0.35) !important;
-        }
-    }
-
-    #section-wave {
-        /* this hides a line made by the container it's in */
-        margin-bottom: -2px;
-    }
-}
-
 #interest {
     background-color: transparent;
     h1 {
@@ -338,7 +293,7 @@ ul:not(.navbar-nav) > li {
         border: none;
 
         &:hover {
-            background: var(--navy-deep);
+            background: var(--navy);
         }
     }
 }
@@ -597,7 +552,7 @@ ul:not(.navbar-nav) > li {
     border-radius: 4px;
     color: var(--navy);
     text-decoration: none;
-    border: solid 1px var(--teal-deep);
+    border: solid 1px var(--navy);
     display: inline-block;
     margin: .1em;
 }
@@ -703,7 +658,7 @@ a {
 
 .cohort-tabs .nav-link.active:hover, .cohort-tabs .nav-link:hover {
     color: white !important;
-    background-color: var(--terracotta-deep);
+    background-color: var(--terracotta);
 }
 
 
@@ -742,7 +697,7 @@ a {
 
 .student-card:hover {
     background-color: var(--white);
-    border-color: var(--teal-deep);
+    border-color: var(--navy);
 
     .student-name {
         color: var(--terracotta-dark) !important;
