@@ -2,8 +2,11 @@
 title: "How to apply"
 ---
 
-![UCL Japanese Garden](../static/japanese_garden.jpg){fig-alt="A paved UCL courtyard with young trees in raised planters, surrounded by brick buildings and a domed tower, with students sitting in the sun"}
+<center>
+![](../static/japanese_garden.jpg){fig-alt="A paved UCL courtyard with young trees in raised planters, surrounded by brick buildings and a domed tower, with students sitting in the sun"}
+</center>
 
+<br />
 
 If you have any questions about the application process, please contact us at [ccmi-cdt@ucl.ac.uk](mailto:ccmi-cdt@ucl.ac.uk).
 
