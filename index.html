@@ -101,28 +101,6 @@ ul.task-list li input[type="checkbox"] {
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-key-facts__list .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-facts',{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: ["listing-facts"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-key-facts__list'] = new List('listing-key-facts__list', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-upcoming-events .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
@@ -241,7 +219,7 @@ window.Quarto = {
  <span class="dropdown-text">Our Leadership Team</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./#contact-us">
+    <a class="dropdown-item" href="./contact-us.html">
  <span class="dropdown-text">Contact us</span></a>
   </li>  
     </ul>
@@ -279,7 +257,7 @@ window.Quarto = {
 <img src="static/ucl_quad.jpg" class="d-block w-100 img-fluid" data-group="intro-gallery" alt="Image of UCL Quad">
 <div class="gallery__item__caption d-sm-block">
 <p>
-</p><p>CCMI is a collaboration between University College London and Imperial College London to offer a novel and innovative PhD training programme at the interface of computational modelling, data sciences, and research software engineering.</p>
+</p><p>CCMI is a collaboration between University College London (UCL) and Imperial College London to offer a novel and innovative PhD training programme at the interface of computational modelling, data sciences, and research software engineering.</p>
 <p></p>
 </div>
 </div>
@@ -287,7 +265,7 @@ window.Quarto = {
 <img src="static/imperial.jpg" class="d-block w-100 img-fluid" data-group="intro-gallery" alt="Image of Imperial College">
 <div class="gallery__item__caption d-sm-block">
 <p>
-</p><p>Students will join world-class research groups across UCL and Imperial, and will benefit from a bespoke training programme around research software engineering and its applications in the computational and data sciences.</p>
+</p><p>Our fully-funded PhD students are based in world-class research groups across UCL and Imperial, and will benefit from a bespoke training programme around research software engineering and its applications in the computational and data sciences.</p>
 <p></p>
 </div>
 </div>
@@ -343,17 +321,7 @@ window.Quarto = {
 </section>
 <section id="interest" class="column-page page-full">
 <div class="d-flex flex-column justify-content-center align-items-center row-gap-4">
-<p><a href="https://ccmi-cdt.org/apply.html" type="button" class="btn btn-outline my-3" id="btn--signup"> <span class="display-6">Click here to apply by 7th January 2027, 16:00 UK local time.</span> </a> <!--<div class="d-flex justify-content-evenly w-75">
- <div>
-<a type="button" class="btn btn-outline-light " id="btn-outline--custom">
-Read About Our Research
-</a>
-</div>
-<div>
-<a type="button" class="btn btn-outline-light " id="btn-outline--custom">
-Read About Our Software
-</a></div>
-</div> --></p>
+<p><a href="https://ccmi-cdt.org/apply.html" type="button" class="btn btn-outline my-3" id="btn--signup"> <span class="display-6">Click here to apply by 7th January 2027, 16:00 UK local time.</span> </a></p>
 </div>
 </section>
 <section id="blog-wrapper">
@@ -401,45 +369,6 @@ Read About Our Software
             
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
-</section>
-<p><br></p>
-<section id="key-facts" class="column-page page-full pt-3">
-<h2 class="key-facts__heading display-1">
-KEY FACTS
-</h2>
-<div id="listing-key-facts__list" class="quarto-listing quarto-listing-container-custom">
-
-    
-        <div class="card border-light p-2">
-        <div class="card-body p-1">
-            <p class="card-text">CCMI offers a fully funded 4 year PhD programme at either UCL or Imperial College</p>
-        </div>
-    </div>
-    
-        <div class="card border-light p-2">
-        <div class="card-body p-1">
-            <p class="card-text">We offer a bespoke cohort training programme consisting of dedicated block workshops, software weeks, summer schools, and many other activities</p>
-        </div>
-    </div>
-    
-        <div class="card border-light p-2">
-        <div class="card-body p-1">
-            <p class="card-text">We provide research opportunities across computational mathematics, scientific algorithms, high-performance computing, research software engineering, data sciences, and applications</p>
-        </div>
-    </div>
-    
-        <div class="card border-light p-2">
-        <div class="card-body p-1">
-            <p class="card-text">We have external partners ranging from innovative SMEs to world-leading HPC labs</p>
-        </div>
-    </div>
-    
-
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1440 320" id="section-wave">
-<path fill="#FBF7F0" fill-opacity="1" d="M0,96L48,112C96,128,192,160,288,192C384,224,480,256,576,245.3C672,235,768,181,864,176C960,171,1056,213,1152,240C1248,267,1344,277,1392,282.7L1440,288L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
-</svg>
 </section>
 </div>
 
