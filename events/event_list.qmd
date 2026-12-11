@@ -11,7 +11,7 @@ listing:
     field-types:
         event_date: date
 
-    sort: "date desc"
+    sort: "event_date desc"
     categories: false
 ---
 
