@@ -1,9 +1,8 @@
 ---
 title: "Seminar on data-driven spectra in dynamical systems"
-event_date: "12/09/2025"
-date: "12/09/2025"
+event_date: "2025-12-09"
 summary: "Dr Matthew Colbrook from Cambridge is talking about data science and dynamical systems."
-categories: [News]
+categories: [Seminar]
 ---
 
 **LOCATION:** ASL S502 - SALC 10 (Access through SHERFIELD BUILDING), Sherfield Building. South Kensington Campus

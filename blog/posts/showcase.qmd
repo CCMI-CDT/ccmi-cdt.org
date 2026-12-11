@@ -1,7 +1,7 @@
 ---
 title: "CCMI Showcase"
 author: "Colin Cotter"
-date: "06/10/2026"
+date: "2026-06-10"
 summary: "Our first annual CCMI Showcase!"
 categories: [News]
 

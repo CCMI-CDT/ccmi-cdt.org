@@ -1,9 +1,8 @@
 ---
 title: "Training Week on Programming Models for Scientific Computing"
-event_date: "10/06/2025"
-date: "10/06/2025"
+event_date: "2025-10-06"
 summary: "Our first CDT training week is starting."
-categories: [News]
+categories: [Training]
 ---
 
 On Monday 1 October our first training week is starting. Students will get to know programming models
