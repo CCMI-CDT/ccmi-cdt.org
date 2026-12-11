@@ -1,6 +1,7 @@
 ---
 name: "Tamsin"
 surname: "Giltinan"
+cohort: "B"
 image: ../static/people/students/tamsin_giltinan.jpg
 
 github: Tamsingil

@@ -1,6 +1,7 @@
 ---
 name: "Thomas"
 surname: "Ghorbanian"
+cohort: "B"
 github: thomasgho
 info:
   - "I'm trying to change how AI for science is done by building it around theorem provers like Lean. My work runs through the whole scientific software stack, from numerical methods and high-performance computing to compilers and systems."
