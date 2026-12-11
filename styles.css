@@ -487,14 +487,16 @@ ul:not(.navbar-nav) > li {
     }
 }
 .nav-link {
-    color: rgba(251, 247, 240, 0.85);
+    color: var(--white);
 
     &:hover {
-        color: var(--peach) !important;
+        color: var(--white) !important;
+        text-decoration: underline 2px var(--teal);
+        text-underline-offset: 8px;
     }
 
     &.active {
-        color: var(--cream) !important;
+        color: var(--white) !important;
         text-decoration: underline 2px var(--teal);
         text-underline-offset: 8px;
     }
@@ -664,8 +666,17 @@ a {
 }
 
 .navbar ul.dropdown-menu {
-    padding-top:0.5rem;
-    padding-bottom:0.5rem;
+    padding:0.5rem;
+    background: var(--white);
+}
+
+.navbar ul.dropdown-menu .dropdown-item {
+    background: var(--white);
+    &:hover {
+        color:var(--navy);
+        background: var(--white);
+        text-decoration: underline;
+    }
 }
 
 /* Student directory cohort tabs and card grid */
