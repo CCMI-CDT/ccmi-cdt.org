@@ -4,8 +4,7 @@
 :root {
     /* Warm Paper palette; keep in sync with theme.scss */
     --cream: #fbf7f0;
-    --sand: #efe6d8;
-    --surface: #ffffff;
+    --white: #ffffff;
     --navy: #12406f;
     --navy-deep: #0c2e52;
     --navy-light: #1b5a8a;
@@ -15,8 +14,6 @@
     --teal-deep: #2e8f91; /* teal that meets 3:1 on cream, for borders */
     --peach: #f6c9a8;
     --ink: #2b2a33;
-    --warm-shadow: 0 8px 30px rgba(120, 80, 40, 0.08);
-    --warm-shadow-hover: 0 12px 34px rgba(120, 80, 40, 0.16);
     --font-heading: "Inter", sans-serif;
     --font-heading-weight: 700;
     --font-body: "Source Sans 3", sans-serif;
@@ -52,10 +49,10 @@ body::before {
 
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
+h1.title,
 .display-1, .display-6 {
-    font-family: var(--font-heading);
-    font-weight: var(--font-heading-weight);
-    letter-spacing: -0.01em;
+    font-family: var(--font-heading) !important;
+    font-weight: var(--font-heading-weight) !important;
 }
 
 .btn,
@@ -73,7 +70,6 @@ nav {
     /* navbar at the top */
     font-size: 1rem;
     background-color: var(--navy);
-    box-shadow: 0 2px 16px rgba(12, 46, 82, 0.18);
     @media only screen and (min-width: 1500px) {
         font-size: 1.3rem;
         .navbar-title {
@@ -84,10 +80,10 @@ nav {
 
 a {
     /* links */
-    color: var(--terracotta-deep);
+    color: var(--navy);
     text-underline-offset: 3px;
     &:hover {
-        color: var(--navy);
+        color: var(--terracotta-deep);
     }
 }
 
@@ -172,7 +168,6 @@ ul:not(.navbar-nav) > li {
         > img {
             object-fit: cover;
             border-radius: 16px;
-            box-shadow: var(--warm-shadow);
         }
         @media only screen and (max-width: 1200px) {
             width: 100%;
@@ -184,7 +179,6 @@ ul:not(.navbar-nav) > li {
 
     .gallery__item__caption {
         background-color: rgba(251, 247, 240, 0.95);
-        box-shadow: var(--warm-shadow-hover);
         border-left: 4px solid var(--terracotta);
         color: var(--ink);
         padding: 14px 18px 4px;
@@ -212,8 +206,7 @@ ul:not(.navbar-nav) > li {
     width: 100%;
     margin-top: 5rem;
 
-    background: var(--surface);
-    box-shadow: var(--warm-shadow);
+    background: var(--white);
     border: none;
     border-top: 4px solid var(--teal);
     padding: 1.8rem;
@@ -227,9 +220,12 @@ ul:not(.navbar-nav) > li {
 #upcoming-events-wrapper:not(:has(.card)) {
     /* don't show an empty strip when there are no upcoming events */
     background: none;
-    box-shadow: none;
     border: none;
     padding: 0;
+}
+
+#student-list-pagination {
+    display:none;
 }
 
 #listing-upcoming-events,
@@ -280,8 +276,7 @@ ul:not(.navbar-nav) > li {
         margin-bottom: 20px;
     }
     .card {
-        border: 1px solid var(--sand);
-        background-color: var(--cream);
+        background-color: var(--cream) !important;
     }
 
     .card-divider {
@@ -333,7 +328,6 @@ ul:not(.navbar-nav) > li {
             text-align: center;
             background: rgba(255, 255, 255, 0.1);
             border-radius: 16px;
-            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
             border: 1px solid rgba(251, 247, 240, 0.35) !important;
         }
     }
@@ -352,19 +346,15 @@ ul:not(.navbar-nav) > li {
 
     #btn--signup {
         font-size: 2rem;
-        transition: background 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        transition: 0.3s ease;
         border-radius: 999px;
         padding: 0.6rem 2.2rem;
         color: white;
         background: var(--terracotta);
         border: none;
-        box-shadow: 0 8px 24px rgba(196, 85, 43, 0.3);
 
         &:hover {
-            background: var(--terracotta-deep);
-            color: white;
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(184, 78, 40, 0.38);
+            background: var(--navy-deep);
         }
     }
 }
@@ -429,7 +419,6 @@ ul:not(.navbar-nav) > li {
         border: none;
         border-radius: 16px;
         overflow: hidden;
-        box-shadow: var(--warm-shadow);
     }
 
     .card-title {
@@ -533,7 +522,6 @@ ul:not(.navbar-nav) > li {
     #contact-us {
         background: rgba(251, 247, 240, 0.94);
         border-radius: 16px;
-        box-shadow: var(--warm-shadow);
         padding: 1.2rem 2rem 1.4rem;
         margin-inline: 1rem;
 
@@ -560,20 +548,17 @@ ul:not(.navbar-nav) > li {
         border-radius: 999px;
         padding: 0.5rem 1.6rem;
         font-weight: 600;
-        box-shadow: var(--warm-shadow);
         border: 2px solid var(--navy);
-        transition: background 0.3s ease, color 0.3s ease;
+        transition: 0.3s ease;
 
         &:hover {
             background-color: var(--navy);
             color: var(--cream);
-            box-shadow: var(--warm-shadow-hover);
         }
     }
 }
 
-.post-container,
-.phd-project-container {
+.post-container {
     /* the events,blog and project cards should fill a grid on 900px and up and just be a column of single cards below that */
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(20vw, 1fr));
@@ -602,14 +587,17 @@ ul:not(.navbar-nav) > li {
         border: none;
         border-radius: 14px;
         overflow: hidden;
-        box-shadow: var(--warm-shadow);
-        transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        transition: 0.3s ease;
 
         &:hover {
-            background-color: var(--sand);
-            transform: translateY(-3px);
-            box-shadow: var(--warm-shadow-hover);
+            background-color: var(--white);
         }
+    }
+    .card-title {
+        transition: 0.3s ease;
+    }
+    .card:hover .card-title {
+        color: var(--terracotta);
     }
 }
 
@@ -637,8 +625,7 @@ ul:not(.navbar-nav) > li {
     /* FAQ entries: warm accent instead of Quarto's default blue */
     border-left-color: var(--terracotta) !important;
     border-radius: 12px;
-    background-color: var(--surface);
-    box-shadow: var(--warm-shadow);
+    background-color: var(--white);
 
     .callout-header {
         color: var(--navy);
@@ -656,7 +643,6 @@ a:focus-visible,
 .btn:focus-visible,
 #btn--signup:focus-visible,
 .btn--contact:focus-visible {
-    /* visible keyboard focus; the buttons' own shadows otherwise hide Bootstrap's ring */
     outline: 3px solid var(--navy);
     outline-offset: 3px;
 }
@@ -665,19 +651,6 @@ nav a:focus-visible,
 #key-facts a:focus-visible,
 .footer__info a:focus-visible {
     outline-color: var(--cream);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    /* drop the hover lifts; layout transforms (gallery captions, title) stay */
-    #btn--signup,
-    .post-container .card,
-    .phd-project-container .card {
-        transition: none !important;
-
-        &:hover {
-            transform: none !important;
-        }
-    }
 }
 
 .card h2.card-title {
@@ -704,8 +677,11 @@ a {
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
-    border-bottom: 2px solid var(--sand);
     padding-bottom: 0.9rem;
+}
+
+.tab-content {
+    border: none;
 }
 
 .cohort-tabs .nav-link {
@@ -718,16 +694,9 @@ a {
     font-weight: 600;
     font-size: 1rem;
     color: var(--navy);
-    background-color: var(--sand);
-    border: 1px solid rgba(18, 64, 111, 0.12);
+    background-color: var(--white);
     text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.cohort-tabs .nav-link:hover {
-    color: var(--navy-deep) !important;
-    background-color: #e6dac6;
-    transform: translateY(-1px);
+    transition: 0.3s ease;
 }
 
 .cohort-tabs .nav-link.active {
@@ -735,31 +704,17 @@ a {
     background-color: var(--navy);
     border-color: var(--navy);
     text-decoration: none;
-    box-shadow: var(--warm-shadow);
 }
+
+.cohort-tabs .nav-link.active:hover, .cohort-tabs .nav-link:hover {
+    color: white !important;
+    background-color: var(--terracotta-deep);
+}
+
 
 .cohort-tabs .nav-link:focus-visible {
     outline: 3px solid var(--teal);
     outline-offset: 2px;
-}
-
-.cohort-tabs .cohort-count {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 1.55rem;
-    height: 1.55rem;
-    padding: 0 0.45rem;
-    border-radius: 999px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    background-color: rgba(18, 64, 111, 0.12);
-    color: var(--navy);
-}
-
-.cohort-tabs .nav-link.active .cohort-count {
-    background-color: rgba(251, 247, 240, 0.2);
-    color: var(--cream);
 }
 
 .student-grid {
@@ -774,21 +729,30 @@ a {
     align-items: center;
     gap: 0.95rem;
     padding: 0.95rem 1.1rem;
-    background-color: var(--surface);
-    border: 1px solid rgba(18, 64, 111, 0.08);
+    background-color: var(--cream);
     border-radius: 14px;
-    box-shadow: var(--warm-shadow);
     text-decoration: none;
     color: var(--ink);
-    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+    transition: 0.3s ease;
+
+    .student-name {
+        transition: 0.3s ease;
+        font-family: var(--font-heading);
+        font-weight: 600;
+        font-size: 1.05rem;
+        color: var(--navy);
+        line-height: 1.25;
+    }
 }
 
 .student-card:hover {
-    transform: translateY(-3px);
-    background-color: var(--sand);
+    background-color: var(--white);
     border-color: var(--teal-deep);
-    box-shadow: var(--warm-shadow-hover);
-    color: var(--navy-deep);
+
+    .student-name {
+        color: var(--terracotta-dark) !important;
+    }
+
 }
 
 .student-card:focus-visible {
@@ -802,7 +766,7 @@ a {
     height: 56px;
     border-radius: 50%;
     overflow: hidden;
-    border: 2px solid var(--sand);
+    border: 2px solid var(--white);
     background-color: var(--navy);
 }
 
@@ -823,8 +787,8 @@ a {
     font-weight: 700;
     font-size: 1.05rem;
     letter-spacing: 0.03em;
-    color: var(--cream);
-    background: linear-gradient(135deg, var(--navy), var(--navy-light));
+    color: var(--white);
+    background: var(--navy);
 }
 
 .student-meta {
@@ -833,25 +797,16 @@ a {
     min-width: 0;
 }
 
-.student-name {
-    font-family: var(--font-heading);
-    font-weight: 600;
-    font-size: 1.05rem;
-    color: var(--navy);
-    line-height: 1.25;
-}
-
 .student-link-hint {
     font-size: 0.85rem;
     color: var(--terracotta-deep);
     margin-top: 0.15rem;
     opacity: 0.85;
-    transition: transform 0.2s ease, opacity 0.2s ease;
+    transition: transform 0.3s ease;
 }
 
 .student-card:hover .student-link-hint {
     opacity: 1;
-    transform: translateX(2px);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -866,3 +821,18 @@ a {
         transform: none;
     }
 }
+
+
+@media (prefers-reduced-motion: reduce) {
+    /* drop the hover lifts; layout transforms (gallery captions, title) stay */
+    #btn--signup,
+    .cohort-tabs .nav-link,
+    .post-container .card {
+        transition: none !important;
+
+        &:hover {
+            transform: none !important;
+        }
+    }
+}
+
